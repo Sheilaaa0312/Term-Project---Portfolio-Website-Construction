@@ -6,7 +6,9 @@ description: "A RevealJS presentation for a digital advertising manager, with re
 
 My presentation asks a simple question: where should the next ad dollar go? I compare my Round 10 Search, Shopping and Display results, then explain what I would test before changing the budget. It is designed for a paid-media manager reviewing campaign performance.
 
-<iframe class="deck-frame" src="portfolio-slides/buhi.html" title="Buhi Round 10 advertising performance RevealJS presentation" loading="lazy" allowfullscreen></iframe>
+<iframe class="deck-frame" src="portfolio-slides/buhi.html" title="Buhi Round 10 advertising performance RevealJS presentation" loading="lazy" allowfullscreen>
+
+</iframe>
 
 [Open full presentation](portfolio-slides/buhi.qmd){.btn .btn-primary} [Read reproducible report and codebook](portfolio-projects/buhi-report.qmd){.btn .btn-outline-primary}
 
@@ -16,9 +18,10 @@ My presentation asks a simple question: where should the next ad dollar go? I co
 
 The presentation uses the same navy and teal palette as my website. SCSS variables set the deck-wide theme, while CSS classes style the metric and conclusion elements.
 
-::: {.panel-tabset}
+::: panel-tabset
 ### Theme variables
-```scss
+
+``` scss
 $body-bg: #f8fafb;
 $body-color: #243746;
 $presentation-heading-color: #183f52;
@@ -26,7 +29,8 @@ $link-color: #087f8c;
 ```
 
 ### Custom classes
-```css
+
+``` css
 .metric-big {
   color: #087f8c;
   font-size: 2.8em;

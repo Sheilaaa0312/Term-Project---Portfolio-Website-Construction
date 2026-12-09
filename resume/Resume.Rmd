@@ -21,7 +21,7 @@ library(tibble)
 ```{r}
 tribble(
   ~degree, ~dates, ~institution,
-  "M.S. Digital Marketing, Marketing Analytics track", "2026–2027 (expected)", "Cal Poly Pomona",
+  "M.S. Digital Marketing, Marketing Analytics emphasis", "2026–2027 (expected)", "Cal Poly Pomona",
   "Honours B.A., Economics and Book & Media Studies", "2022–2026", "University of Toronto"
 ) |>
   detailed_entries(what = degree, when = dates, with = institution)
@@ -29,34 +29,39 @@ tribble(
 
 # Internship Experience
 
-## Social Media Specialist Intern — Tesee, Inc. | March–August 2026
+**Social Media Specialist Intern — Tesee, Inc. | Mar–Aug 2026**
 
-- Benchmarked 5+ AI smart-glasses Kickstarter campaigns and competitor websites and social channels to inform pre-launch marketing.
-- Planned social content and creative requirements for Facebook and Instagram, including a product-trailer storyboard.
-- Coordinated with 20+ photography studios and 15+ graphic designers and supported production of 20 lifestyle product photos.
-- Built a database of 350+ Instagram and TikTok creator profiles for future outreach.
+- Benchmarked 5+ AI smart-glasses Kickstarter campaigns and competitor sites/social channels to inform positioning and pre-launch strategy.
+- Planned Facebook and Instagram content across campaign phases and storyboarded a 90–120-second T1 product trailer.
+- Coordinated 20+ photography studios and 15+ designers, bilingual feedback, 5 designer tests and 20 lifestyle product photos.
+- Built a database of 350+ Instagram and TikTok creators, evaluating audience, engagement, location and content fit for future outreach.
 
-## SEO Intern — Pixocial (Meitu subsidiary) | May–December 2025
+**SEO Intern — Pixocial (Meitu majority-owned subsidiary) | May–Dec 2025**
 
-- Researched Vietnamese-market keywords, developed 40+ content briefs and contributed to 60 published articles for BeautyPlus and AirBrush. The content reached 3,000+ daily blog views.
-- Re-optimized declining content following a Google algorithm update; rankings improved for 80% of the targeted articles.
-- Screened 2,000+ websites and sent 1,400 outreach emails, securing 41 backlinks. Drafted 40+ guest-post outlines and produced 20+ AI-assisted articles.
-- Optimized internal linking across 51 English, Vietnamese and Thai webpages.
-- Supported 20+ product tutorial posts on TikTok and Lemon8; the TikTok content accumulated 180,000+ views.
+- Researched Vietnam-market keywords and developed 40+ briefs for 60 published BeautyPlus and AirBrush articles; content reached 3K+ daily views, with several #1 rankings and 100+ app installs in one day.
+- Re-optimized content after a Google algorithm update, improving rankings for 80% of targeted articles.
+- Screened 2,000+ sites (DA >30), sent 1,400 outreach emails and secured 41 backlinks; drafted 40+ guest-post outlines and 20+ AI-assisted articles, reducing content costs by 23%.
+- Improved internal links across 51 English, Vietnamese and Thai webpages; created visual assets for 4 keyword pages and launched TikTok and Lemon8 accounts with 20+ tutorials and 180K+ TikTok views.
 
-## Project Associate Intern — DDI China (Shanghai) Co., Ltd | May–July 2024
+**Project Associate Intern — DDI China (Shanghai) Co., Ltd | May–Jul 2024**
 
-- Supported talent-assessment projects, assisted 30+ candidates and organized 200+ assessment records.
-- Collaborated with project managers and IT teams to troubleshoot systems, prepare materials and support on-site project execution.
+- Supported Seres AITO and TDK Dongguan assessments for 30+ candidates; organized 200+ records with 100% data completeness and coordinated troubleshooting and on-site execution with PM and IT teams.
 
 # Skills
 
-**Marketing:** SEO, keyword research, content planning, competitor research, backlink outreach, creator research, Ahrefs, Semrush, Similarweb and WordPress.
+**Marketing:** SEO, keyword research, content planning, competitor and creator research, backlink outreach, Ahrefs, Semrush, Similarweb, WordPress.
 
-**Analytics:** R, tidyverse, SQL, BigQuery, GA4, Quarto, Excel, survey research and data visualization.
+**Analytics:** R, tidyverse, SQL, BigQuery, GA4, Quarto, Excel, survey research, data visualization.
+
+**Creative and productivity:** Canva, CapCut, Recraft, PowerPoint, Google Sheets, Docs and Slides.
 
 # Selected Certifications
 
-- Google Analytics Certification (2026) — Google
-- Generative AI for Marketing Professional Certificate — American Marketing Association, September 2026
-- Introduction to SQL — DataCamp, September 2026
+- Google Analytics Certification — Google, 2026
+- Generative AI for Marketing Professional Certificate — American Marketing Association, Sep 2026
+- Introduction to SQL — DataCamp, Sep 2026
+
+# Recognition and Volunteering
+
+- SMC Undergraduate Research Colloquium Certificate of Participation, Apr 2025.
+- Fort William Historical Park Winter Carnival and MLWS-LakeheadU Opening Ceremony volunteer, Dec 2019.

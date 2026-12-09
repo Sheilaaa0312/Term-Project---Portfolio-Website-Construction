@@ -17,7 +17,7 @@ if (file.exists("resume/Resume.pdf")) {
 
 ## Education
 
-**California State Polytechnic University, Pomona** — M.S. in Digital Marketing, Marketing Analytics track, August 2026–August 2027 (expected)
+**California State Polytechnic University, Pomona** — M.S. in Digital Marketing, Marketing Analytics emphasis, August 2026–August 2027 (expected)
 
 **University of Toronto** — Honours Bachelor of Arts, double major in Economics and Book & Media Studies, September 2022–June 2026
 
@@ -25,29 +25,33 @@ if (file.exists("resume/Resume.pdf")) {
 
 ### Social Media Specialist Intern — Tesee, Inc. | March–August 2026
 
-- Benchmarked 5+ AI smart-glasses Kickstarter campaigns and competitor websites and social channels to inform pre-launch marketing.
-- Planned social content and creative requirements for Facebook and Instagram, including a product-trailer storyboard.
-- Coordinated with 20+ photography studios and 15+ graphic designers and supported production of 20 lifestyle product photos.
-- Built a database of 350+ Instagram and TikTok creator profiles for future outreach.
+- Benchmarked 5+ AI smart-glasses Kickstarter campaigns and competitor websites/social channels, analyzing positioning, UGC, mobile experience, and campaign structure to inform Tesee’s website and pre-launch marketing strategy.
+- Planned pre-/during-/post-Kickstarter social content for Facebook and Instagram, developing post concepts, copy, visual requirements, and a 90-120 second T1 product trailer storyboard covering key features through CTA.
+- Sourced and coordinated 20+ photography studios and 15+ graphic designers, managing quotes, creative briefs, and bilingual feedback between U.S. and China teams; supported 5 external designer tests and coordinated production of 20 lifestyle product photos.
+- Built a database of 350+ Instagram and TikTok creators/KOLs, evaluating niche, audience size, posting activity, engagement signals, location, and content fit to support future influencer outreach.
 
-### SEO Intern — Pixocial (Meitu subsidiary) | May–December 2025
+### SEO Intern — Pixocial (Meitu, Inc. majority-owned subsidiary) | May–December 2025
 
-- Researched Vietnamese-market keywords, developed 40+ content briefs and contributed to 60 published articles for BeautyPlus and AirBrush. The content reached 3,000+ daily blog views.
-- Re-optimized declining content following a Google algorithm update; rankings improved for 80% of the targeted articles.
-- Screened 2,000+ websites and sent 1,400 outreach emails, securing 41 backlinks. Drafted 40+ guest-post outlines and produced 20+ AI-assisted articles.
-- Optimized internal linking across 51 English, Vietnamese and Thai webpages.
-- Supported 20+ product tutorial posts on TikTok and Lemon8; the TikTok content accumulated 180,000+ views.
+- Researched Vietnam-market keywords and developed 40+ content briefs, contributing to 60 published articles for BeautyPlus and AirBrush; content reached 3K+ daily blog views, with several articles ranking #1 and together generating 100+ app installs in a single day.
+- Re-optimized declining content following a Google algorithm update by adjusting keyword usage, titles, copy, and visuals; improved rankings for 80% of targeted articles and restored several previously high-performing pages.
+- Screened 2,000+ websites (DA >30) and conducted 1,400 outreach emails, securing 41 backlinks; drafted 40+ guest-post outlines and produced 20+ AI-assisted articles, reducing content-production costs by 23%.
+- Optimized internal-link structures across 51 English, Vietnamese, and Thai webpages, identifying keyword-rich anchor text and linking opportunities to strengthen site structure and SEO performance.
+- Created visual assets for 4 SEO keyword variation pages and launched BeautyPlus Academy accounts on TikTok and Lemon8; managed profile setup, cover images, captions, hashtags, and publishing for 20+ product tutorial posts, with TikTok content accumulating 180K+ views.
 
 ### Project Associate Intern — DDI China (Shanghai) Co., Ltd | May–July 2024
 
-- Supported talent-assessment projects, assisted 30+ candidates and organized 200+ assessment records.
-- Collaborated with project managers and IT teams to troubleshoot systems, prepare materials and support on-site project execution.
+- Supported talent-assessment projects for Seres AITO and TDK Dongguan, hosting 30+ candidates, providing system guidance and account setup, and organizing 200+ assessment records including recordings, videos, and questionnaires with 100% data completeness.
+- Partnered with PM and IT teams in Shanghai to troubleshoot system issues, prepare assessment materials, and support on-site project execution in Shenzhen.
 
 ## Skills
 
 **Marketing:** SEO, keyword research, content planning, competitor research, backlink outreach, creator research, Ahrefs, Semrush, Similarweb and WordPress.
 
 **Analytics:** R, tidyverse, SQL, BigQuery, GA4, Quarto, Excel, survey research and data visualization.
+
+**Creative and content:** Canva, CapCut, Recraft.
+
+**Productivity:** Microsoft Excel, PowerPoint, Google Sheets, Docs and Slides.
 
 ## Selected certifications
 
@@ -58,6 +62,12 @@ if (file.exists("resume/Resume.pdf")) {
 | [Introduction to SQL](https://www.datacamp.com/completed/statement-of-accomplishment/course/3e8ae36f9d7fef4a468bc3f7809d68cf111da639) | DataCamp · September 2026 |
 
 Additional graduate coursework includes Google Ads Search, digital advertising, email marketing, Excel PivotTables, BigQuery and research ethics training.
+
+
+## Recognition and volunteering
+
+- SMC Undergraduate Research Colloquium 2025 Certificate of Participation, April 2025.
+- Volunteered at Fort William Historical Park Winter Carnival and MLWS-LakeheadU Opening Ceremony, December 2019.
 
 ## Selected projects
 
