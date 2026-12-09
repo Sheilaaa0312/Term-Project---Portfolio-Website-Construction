@@ -1,0 +1,60 @@
+---
+title: "Content gap analysis and lead-generation measurement"
+description: "A structured content coding and GA4 measurement plan for my orthodontics capstone objective; research in progress."
+categories: [Content Analysis, GA4, Research Design, Capstone]
+---
+
+::: {.callout-note}
+**Research design — not completed analysis.** This page documents my AO3 methodology from the final fall proposal. No private client data, participant records or fabricated findings are included.
+:::
+
+## Analytical framework
+
+Content Gap Analysis is the primary framework, supported by structured assessment of coverage and clarity. I plan to triangulate potential information needs (RQ1), website content gaps (RQ2), and validated content engagement and consultation-related behavior (RQ3). [Read the full project summary](../case-study.qmd).
+
+## Audit data dictionary
+
+[Download the blank page-topic coding CSV](../portfolio-data/ao3-audit-template.csv). It contains headers only, ready for authorized data collection. One row represents one page-topic assessment.
+
+| Field | Definition / allowable values |
+|---|---|
+| practice | Practice identifier or name |
+| page_title, page_url | Page title and public URL |
+| page_type | Purpose of webpage (treatment, FAQ, provider, financial, etc.) |
+| access_date | Review date, YYYY-MM-DD |
+| accessibility_status | Accessible / inaccessible |
+| topic | Information topic defined in the codebook |
+| applicable | Yes / no; whether topic is relevant to this page |
+| coverage_score | 0 absent, 1 brief, 2 explained; blank if inaccessible or nonapplicable |
+| clarity_notes | Separate notes about unexplained terminology or confusing/incomplete wording |
+| supporting_excerpt | Minimal supporting evidence for coding (for authorized research use) |
+| coding_notes | Ambiguities, coding decisions or other context |
+
+## Planned descriptive analysis
+
+Compare coverage frequencies by practice and topic using eligible page-topic records. At website level, use the strongest documented coverage by topic and retain page-level weaknesses separately. Code public reviews thematically; count each eligible review once per theme, allowing multiple themes per review. Percentages may exceed 100% across themes. The final proposal specifies a single coder; no intercoder reliability test is planned.
+
+## GA4 measurement definitions
+
+| Measure | Interpretation / calculation |
+|---|---|
+| Page views | Recorded content exposure; not unique people |
+| Landing sessions | Sessions beginning on a page or category |
+| Engagement rate | Engaged sessions divided by compatible session counts |
+| Average engagement time per session | Compatible total engagement time divided by sessions |
+| Consultation-related action rate | Eligible sessions with a validated action divided by eligible sessions under the same category and scope |
+
+Keep preliminary actions, such as CTA clicks or form starts, separate from validated successful consultation requests. Do not attribute all session behavior to every page viewed. Actual inquiries or bookings require independently validated outcome data and reliable linkage. Detailed session-level analysis depends on appropriate data and tracking quality.
+
+## Planned priority classification
+
+| Priority | Decision rule |
+|---|---|
+| High | Substantial gap or clarity issue and strong relevance evidence |
+| Medium | Documented issue with less urgency or weaker evidence |
+| Low | Adequate coverage and clarity, with no substantial documented gap |
+| Pending assessment | Insufficient or conflicting evidence |
+
+The matrix is a decision-support tool, not a statistically validated scoring model. Low traffic alone is not evidence of low demand or low priority. No priority ratings have been assigned here.
+
+**Source:** Group 6 fall 2026 CEP written proposal, AO3 objectives, secondary-data methods, GA4 methods and AO3 data analysis table. The template is my proposed working format, not a completed research dataset.

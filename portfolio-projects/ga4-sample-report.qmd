@@ -1,0 +1,70 @@
+---
+title: "GA4 ecommerce traffic and purchase behavior"
+description: "Reproducible summaries from a public historical GA4 sample; Group 6 collaborative coursework."
+categories: [GA4, BigQuery, R, Web Analytics]
+execute:
+  echo: true
+  warning: false
+  message: false
+---
+
+## Business question and provenance
+
+Where does the ecommerce customer journey lose the most observed users, and how does session purchase rate vary by segment? This is Google's obfuscated Merchandise Store sample, November 1, 2020–January 31, 2021. Source: [Google Developers](https://developers.google.com/analytics/bigquery/web-ecommerce-demo-dataset) and Group 6 CEP11 Data Preparation, GA4-5 and GA4-6 validation summaries. Collaborative coursework; these are not my personal website or client results. My individual SQL work is linked separately in [GA4 SQL coursework](ga4-sql.qmd).
+
+The CSVs reproduce documented aggregate results, not raw events. [Overview](../portfolio-data/ga4-sample-overview.csv) · [Segments](../portfolio-data/ga4-sample-segments.csv) · [Ordered funnel](../portfolio-data/ga4-sample-funnel.csv).
+
+## Codebook
+
+| Field | Definition |
+|---|---|
+| `days`, `events`, `page_views`, `purchase_events` | Days covered and counts of exported event rows, page_view events and purchase events |
+| `observed_ids` (overview) | Distinct observed user_pseudo_id, not known people |
+| `sessions` | Distinct valid pairs of user_pseudo_id and integer ga_session_id |
+| `purchasing_sessions` | Observed sessions with at least one purchase event |
+| `segment` | Time or device / first-user medium segment; segments overlap |
+| `stage`, `observed_ids` (funnel) | Ordered user-ID stage and count reaching that stage, potentially across sessions |
+
+[Download the full data codebook](../portfolio-data/CODEBOOK.md)
+
+## Reproducible aggregate analysis
+
+```{r}
+library(tidyverse)
+overview <- read_csv("../portfolio-data/ga4-sample-overview.csv", show_col_types = FALSE)
+overview |> mutate(session_purchase_rate = purchasing_sessions / sessions)
+segments <- read_csv("../portfolio-data/ga4-sample-segments.csv", show_col_types = FALSE) |>
+  mutate(rate = purchasing_sessions / sessions)
+segments
+```
+
+```{r}
+#| fig-alt: "December has the highest rate of the selected overlapping segments."
+segments |>
+  ggplot(aes(reorder(segment, rate), rate)) +
+  geom_col(fill = "#087f8c") + coord_flip() +
+  scale_y_continuous(labels = scales::label_percent(accuracy = .1)) +
+  labs(x = NULL, y = "Session purchase rate") + theme_minimal()
+```
+
+```{r}
+funnel <- read_csv("../portfolio-data/ga4-sample-funnel.csv", show_col_types = FALSE) |>
+  mutate(stage = fct_inorder(stage), share = observed_ids / first(observed_ids),
+         dropoff = 1 - observed_ids / lag(observed_ids))
+funnel
+```
+
+```{r}
+#| fig-alt: "The greatest drop-off is product view to add to cart."
+funnel |>
+  ggplot(aes(stage, observed_ids)) + geom_col(fill = "#087f8c") +
+  geom_text(aes(label = scales::comma(observed_ids)), vjust = -.4) +
+  scale_y_continuous(expand = expansion(mult = c(0, .15))) +
+  labs(x = NULL, y = "Observed user IDs") + theme_minimal()
+```
+
+## Interpretation and limitations
+
+Overall session purchase rate is 1.35%. The ordered user-ID funnel completion is 4.63% and view-to-cart drop-off is 80.32%. These use different denominators. Investigate product-page information and merchandising before controlled tests. Organic is first-user medium, not session attribution. Segment comparisons are descriptive, not causal; the sample has obfuscated placeholders and missing landing pages. The original team verified its SQL-to-dashboard outputs, not equivalence to the live GA4 interface. The R code reproduces the aggregate analysis, not the original raw-event extraction.
+
+[My individual GA4 SQL Pack](https://github.com/Sheilaaa0312/GA4-4_SQL_Pack) · [Google sample dataset](https://developers.google.com/analytics/bigquery/web-ecommerce-demo-dataset)

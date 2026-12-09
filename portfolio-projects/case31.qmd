@@ -1,0 +1,22 @@
+---
+title: "Credit union member experience"
+description: "Explore service ratings, awareness and usage using a Case 31 teaching dataset."
+categories: [R, Dashboard, Survey Research]
+---
+
+## Business question
+
+How can a credit union understand member evaluations of employees, operations and available services?
+
+## Data and method
+
+The existing dashboard uses the prepared Case 31 workbook (128 records), with item-specific valid response denominators. It summarizes employee and operational ratings, overall evaluation, and service awareness. This is course teaching data, not an original survey conducted by me.
+
+[Open dashboard and data notes](../dashboard.qmd){.btn .btn-primary} [View interactive dashboard](../case31-dashboard.qmd){.btn .btn-outline-primary}
+
+## Further coursework
+
+- [Measurement model assessment source](https://github.com/Sheilaaa0312/M13_Case31_Measurement_Model_Assessment)
+- [Structural model and hypothesis testing source](https://github.com/Sheilaaa0312/M15-Structural-Model-Hypothesis-Testing-with-Case-31)
+
+Interpret model results only from their original outputs and instructor-reviewed analyses. The dashboard is descriptive and does not establish causality.

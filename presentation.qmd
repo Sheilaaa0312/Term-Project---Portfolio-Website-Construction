@@ -1,0 +1,45 @@
+---
+title: "Advertising Performance"
+subtitle: "Buhi: revenue versus efficiency | Quarto RevealJS"
+description: "A RevealJS presentation for a digital advertising manager, with reproducible analysis and styling source."
+---
+
+My presentation asks a simple question: where should the next ad dollar go? I compare my Round 10 Search, Shopping and Display results, then explain what I would test before changing the budget. It is designed for a paid-media manager reviewing campaign performance.
+
+<iframe class="deck-frame" src="portfolio-slides/buhi.html" title="Buhi Round 10 advertising performance RevealJS presentation" loading="lazy" allowfullscreen></iframe>
+
+[Open full presentation](portfolio-slides/buhi.qmd){.btn .btn-primary} [Read reproducible report and codebook](portfolio-projects/buhi-report.qmd){.btn .btn-outline-primary}
+
+[Slide source on GitHub (after publishing)](https://github.com/Sheilaaa0312/M10-Hands-on-Practice/blob/main/portfolio-slides/buhi.qmd)
+
+## How I styled the slides
+
+The presentation uses the same navy and teal palette as my website. SCSS variables set the deck-wide theme, while CSS classes style the metric and conclusion elements.
+
+::: {.panel-tabset}
+### Theme variables
+```scss
+$body-bg: #f8fafb;
+$body-color: #243746;
+$presentation-heading-color: #183f52;
+$link-color: #087f8c;
+```
+
+### Custom classes
+```css
+.metric-big {
+  color: #087f8c;
+  font-size: 2.8em;
+  font-weight: 750;
+}
+```
+
+### RevealJS features
+
+- Two-column layout for comparing values.
+- R-generated chart using the same CSV as the report.
+- Slide numbers, presenter notes, and a final decision slide.
+- Keyboard navigation and fullscreen viewing.
+:::
+
+[Theme source](portfolio-slides/deck.scss) · [CSS source](portfolio-slides/deck.css) · [GitHub project](https://github.com/Sheilaaa0312/M10-Hands-on-Practice)

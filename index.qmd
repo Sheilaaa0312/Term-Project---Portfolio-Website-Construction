@@ -1,0 +1,108 @@
+---
+title: "Xueying Luo (Sheila)"
+description: "Xueying Luo's portfolio: SEO, content strategy, digital marketing and marketing analytics."
+toc: false
+page-layout: full
+---
+
+::: {.hero-intro}
+::: {.columns}
+::: {.column width="68%"}
+[SEO · CONTENT STRATEGY · MARKETING ANALYTICS]{.eyebrow}
+
+[Hi, I'm Sheila.]{.hero-heading}
+
+I'm a graduate student in Digital Marketing at Cal Poly Pomona, with a background in Economics and Book & Media Studies from the University of Toronto. My internships introduced me to SEO, content planning and social media. Now I'm learning how to use data to understand what works, what doesn't, and what marketers can do next.
+
+I'm interested in marketing analytics and search-focused roles where I can combine research, creativity and data.
+
+[Explore my work](marketing-analytics.qmd){.btn .btn-primary} [View my résumé](resume.qmd){.btn .btn-outline-primary}
+:::
+::: {.column width="32%" .profile-photo}
+![](images/profile.JPG){fig-alt="Portrait of Xueying Luo"}
+:::
+:::
+:::
+
+## A few highlights
+
+::: {.portfolio-grid}
+::: {.portfolio-card}
+[60]{.metric-number}
+
+Articles I contributed to through SEO research and content planning
+:::
+::: {.portfolio-card}
+[41]{.metric-number}
+
+Backlinks secured through website research and outreach
+:::
+::: {.portfolio-card}
+[350+]{.metric-number}
+
+Creator profiles researched for influencer outreach
+:::
+::: {.portfolio-card}
+[2nd / 30]{.metric-number}
+
+Final-round revenue ranking in the Buhi advertising simulation
+:::
+:::
+
+## Featured projects
+
+::: {.portfolio-grid}
+::: {.portfolio-card}
+[CLIENT PROJECT · IN PROGRESS]{.eyebrow}
+
+### PhD Orthodontics
+
+I'm working on content and lead generation for an orthodontic practice as part of my graduate capstone. My focus is on the information patients need before reaching out.
+
+[Explore the case study](case-study.qmd)
+:::
+::: {.portfolio-card}
+[PUBLIC SAMPLE DATA · SQL & R]{.eyebrow}
+
+### GA4 ecommerce analytics
+
+Explore website traffic, purchasing sessions and the customer journey using Google's historical ecommerce sample. Includes my own SQL coursework and a separate team analysis.
+
+[Explore web analytics](ga4-sample.qmd)
+:::
+::: {.portfolio-card}
+[CLASS SIMULATION · PAID MEDIA]{.eyebrow}
+
+### Buhi advertising performance
+
+I finished Round 10 with $149,735 in simulated revenue and 4.26× ROAS. I compare the three advertising channels to see where the next ad dollar might go.
+
+[View the presentation](presentation.qmd)
+:::
+:::
+
+## Education
+
+**Cal Poly Pomona** — M.S. in Digital Marketing, Marketing Analytics track (expected 2027)
+
+**University of Toronto** — Honours B.A., double major in Economics and Book & Media Studies (2026)
+
+## Skills I bring to the table
+
+| Digital marketing | Analytics & reporting |
+|---|---|
+| Keyword research, content briefs, link building | R, tidyverse, data visualization |
+| Competitive research, social content planning | SQL, BigQuery, GA4 |
+| Ahrefs, Semrush, Similarweb, WordPress | Quarto, dashboards, survey research |
+
+## Selected certificates
+
+- Google Analytics Certification (2026) — Google
+- [Generative AI for Marketing Professional Certificate — American Marketing Association](https://www.linkedin.com/learning/certificates/4336e75608c11bd946deba350b3fed4b3da1dfd0b4cf9c3d7a224a2fcd21e616/)
+- [Introduction to SQL — DataCamp](https://www.datacamp.com/completed/statement-of-accomplishment/course/3e8ae36f9d7fef4a468bc3f7809d68cf111da639)
+
+## Let's connect
+
+Thanks for stopping by! I'm interested in opportunities in marketing analytics, SEO and content strategy, and I'd be happy to connect.
+
+[LinkedIn](https://www.linkedin.com/in/xueying-luo-1a4ba1263/) · [GitHub](https://github.com/Sheilaaa0312) · [Email](mailto:luoxueying7@gmail.com)

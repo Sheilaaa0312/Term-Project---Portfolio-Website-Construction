@@ -1,0 +1,4 @@
+# Commit the Quarto-rendered docs/ folder to GitHub before deploying.
+[build]
+  publish = "docs"
+  command = ""

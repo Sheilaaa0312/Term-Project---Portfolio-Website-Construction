@@ -1,0 +1,95 @@
+---
+title: "Website Traffic & Ecommerce Analytics"
+subtitle: "GA4 · BigQuery · R | historical public sample"
+description: "Ecommerce traffic and ordered funnel analysis using a Google public sample and collaborative course data."
+---
+
+I wanted to understand how people move through an ecommerce website, from browsing products to making a purchase. I used Google’s public GA4 sample data. This page combines my individual SQL coursework with a separate Group 6 team analysis. Neither represents traffic from my portfolio or our orthodontics client.
+
+::: {.portfolio-grid}
+::: {.portfolio-card}
+[360,129]{.metric-number}
+
+Observed sessions
+:::
+::: {.portfolio-card}
+[1.35%]{.metric-number}
+
+Sessions with a purchase
+:::
+::: {.portfolio-card}
+[80.32%]{.metric-number}
+
+View-to-cart drop-off (ordered user-ID funnel)
+:::
+:::
+
+## My individual SQL example: which events were most common?
+
+For my GA4-4 assignment, I queried the same public sample for November 1–7, 2020. I grouped events by name and counted event rows and distinct observed user IDs. Here is one of my eight queries and its top five results.
+
+```sql
+SELECT
+  event_name,
+  COUNT(*) AS event_count,
+  COUNT(DISTINCT user_pseudo_id) AS user_count
+FROM `bigquery-public-data.ga4_obfuscated_sample_ecommerce.events_*`
+WHERE _TABLE_SUFFIX BETWEEN '20201101' AND '20201107'
+GROUP BY event_name
+ORDER BY event_count DESC;
+```
+
+| Event | Event count | Observed user IDs |
+|---|---:|---:|
+| page_view | 101,490 | 19,902 |
+| user_engagement | 91,167 | 16,210 |
+| scroll | 36,618 | 12,016 |
+| view_item | 33,746 | 4,937 |
+| session_start | 25,141 | 19,894 |
+
+Page views were the most common recorded activity. However, a person can trigger multiple events, and these ID counts are not necessarily distinct people. The one-week results are separate from the three-month team analysis below.
+
+[See all eight SQL queries and original results](https://github.com/Sheilaaa0312/GA4-4_SQL_Pack/blob/main/GA4-4_SQL_Pack.qmd).
+
+## Customer journey (team analysis, November 2020–January 2021)
+
+```{r}
+#| echo: false
+#| warning: false
+#| message: false
+#| fig-alt: "61252 product viewers, 12052 cart users, 4909 checkout users, 2833 purchasing users."
+library(tidyverse)
+read_csv("portfolio-data/ga4-sample-funnel.csv", show_col_types = FALSE) |>
+  mutate(stage = fct_inorder(stage)) |>
+  ggplot(aes(stage, observed_ids)) + geom_col(fill = "#087f8c") +
+  geom_text(aes(label = scales::comma(observed_ids)), vjust = -.4) +
+  scale_y_continuous(expand = expansion(mult = c(0, .15))) +
+  labs(x = NULL, y = "Observed user IDs") + theme_minimal()
+```
+
+The group validated 4,848 purchasing sessions out of 360,129 sessions. In the separate ordered user-ID funnel, 2,833 of 61,252 product viewers reached purchase after the intermediate stages. These two rates are not interchangeable. The largest observed drop-off suggests investigating product information and add-to-cart usability.
+
+[Reproducible report, codebook and data](portfolio-projects/ga4-sample-report.qmd){.btn .btn-primary}
+
+## Do purchase rates differ by segment?
+
+```{r}
+#| echo: false
+#| warning: false
+#| message: false
+#| fig-alt: "Session purchase rates for December, mobile, all sessions, mobile-organic and organic."
+read_csv("portfolio-data/ga4-sample-segments.csv", show_col_types = FALSE) |>
+  mutate(rate = purchasing_sessions / sessions) |>
+  ggplot(aes(reorder(segment, rate), rate)) +
+  geom_col(fill = "#087f8c") + coord_flip() +
+  scale_y_continuous(labels = scales::label_percent(accuracy = .1)) +
+  labs(x = NULL, y = "Session purchase rate") + theme_minimal()
+```
+
+December had the highest purchase rate among these selected segments. Organic here refers to first-user medium, not the source of the purchasing session. These groups overlap, so I would use them to guide further investigation, not to claim that one channel caused more purchases.
+
+## Data quality and transfer to client work
+
+The public sample covers November 2020 through January 2021. Missing landing pages and obfuscated acquisition labels limit interpretation. The Group 6 technical workflow demonstrated how to validate session counts and rates before reporting; a real consultation funnel requires separately verified events and outcomes.
+
+This case uses historical public ecommerce data, not traffic from my portfolio. Personal website tracking has not been configured; using this case in place of that assignment requirement is subject to instructor approval.

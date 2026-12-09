@@ -1,0 +1,16 @@
+[
+  {
+    "listing": "/listings.html",
+    "items": []
+  },
+  {
+    "listing": "/marketing-analytics.html",
+    "items": [
+      "/portfolio-projects/buhi-report.html",
+      "/portfolio-projects/ao3-content-analysis.html",
+      "/portfolio-projects/case31.html",
+      "/portfolio-projects/ga4-sample-report.html",
+      "/portfolio-projects/ga4-sql.html"
+    ]
+  }
+]

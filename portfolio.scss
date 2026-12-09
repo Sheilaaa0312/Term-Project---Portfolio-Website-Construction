@@ -1,0 +1,25 @@
+/*-- scss:defaults --*/
+$portfolio-accent: #087f8c;
+$portfolio-dark: #183f52;
+$body-bg: #f8fafb;
+$body-color: #243746;
+$headings-color: $portfolio-dark;
+$font-family-sans-serif: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+/*-- scss:rules --*/
+.navbar { box-shadow: 0 2px 12px rgba(24,63,82,.12); }
+.navbar .nav-link { font-size: .9rem; }
+.quarto-title h1 { font-weight: 750; letter-spacing: -.035em; }
+.hero-intro { padding: 1.1rem 0; }
+.eyebrow { color: #066773; font-weight: 700; letter-spacing: .11em; text-transform: uppercase; font-size: .78rem; }
+.hero-heading { font-size: clamp(2rem, 4vw, 3.4rem); line-height: 1.1; font-weight: 750; color: $portfolio-dark; letter-spacing: -.04em; }
+.profile-photo img { width: min(100%, 270px); aspect-ratio: 1; object-fit: cover; border-radius: 50%; border: 5px solid white; box-shadow: 0 10px 28px rgba(24,63,82,.13); }
+.portfolio-grid { display:grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,230px),1fr)); gap:1rem; margin:1.2rem 0 2rem; }
+.portfolio-card { background:white; border:1px solid #dce6e8; border-radius:12px; padding:1.25rem; box-shadow:0 4px 12px rgba(24,63,82,.04); }
+.portfolio-card h3 { margin-top:.3rem; font-size:1.15rem; }
+.metric-number { color:#066773; font-size:2.1rem; font-weight:750; margin:0; }
+.tagline { color:#48636c; font-size:.85rem; font-weight:650; letter-spacing:.04em; }
+.section-note { border-left:4px solid $portfolio-accent; padding: .8rem 1rem; background:#eaf4f4; border-radius:0 8px 8px 0; }
+.deck-frame { width:100%; aspect-ratio:16/9; border:1px solid #dce6e8; border-radius:10px; background:white; }
+.quarto-listing .card { border-radius:12px; }
+.btn { margin: .15rem .25rem .15rem 0; }
+@media(max-width:767px) { .profile-photo { text-align:center; } }

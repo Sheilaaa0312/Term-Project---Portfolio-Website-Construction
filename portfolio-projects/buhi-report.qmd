@@ -1,0 +1,80 @@
+---
+title: "Buhi: Revenue and advertising efficiency"
+description: "Individual Round 10 simulation analysis across Search, Display, and Shopping."
+categories: [R, Paid Media, Simulation]
+execute:
+  echo: true
+  warning: false
+  message: false
+---
+
+## Business question
+
+Which advertising channel generated the most reported revenue per dollar of actual spend, and what should a manager investigate before reallocating the next budget?
+
+## Data and codebook
+
+Source: my Stukent Round 10 Campaign Optimization leaderboard and channel/ad review screenshots, captured December 9, 2026. The three files are manually transcribed aggregates, not raw event exports. Only my own results are included. Earlier rounds are omitted because original spend and revenue are not verified here.
+
+[Channel data](../portfolio-data/buhi-round10-channels.csv) · [Overall data](../portfolio-data/buhi-round10-overall.csv) · [Ad data](../portfolio-data/buhi-round10-ads.csv)
+
+| Field | Definition |
+|---|---|
+| `channel`, `ad` | Platform advertising channel and ad label; ad records cover Search and Display only |
+| `budget`, `spend`, `revenue` | Allocated budget, actual cost and reported attributed revenue in simulated USD; ad-level spend missing for Search |
+| `impressions`, `clicks`, `conversions` | Platform-reported counts |
+| `round`, `rank`, `participants` | Simulation round, leaderboard position and number of listed participants |
+| `reported_profit` | Simulation-reported revenue less ad cost; not net business profit |
+| `roas`, `ctr`, `cvr`, `cpa`, `cpc`, `budget_use` | Revenue/spend, clicks/impressions, conversions/clicks, spend/conversions, spend/clicks and spend/budget |
+
+[Download the full data codebook](../portfolio-data/CODEBOOK.md)
+
+## Reproducible analysis
+
+```{r}
+library(tidyverse)
+channels <- read_csv("../portfolio-data/buhi-round10-channels.csv", show_col_types = FALSE) |>
+  mutate(roas = revenue / spend, budget_use = spend / budget,
+         revenue_share = revenue / sum(revenue))
+overall <- read_csv("../portfolio-data/buhi-round10-overall.csv", show_col_types = FALSE) |>
+  mutate(roas = revenue / spend, ctr = clicks / impressions,
+         cvr = conversions / clicks, cpa = spend / conversions,
+         cpc = spend / clicks)
+channels
+overall
+```
+
+```{r}
+channels |>
+  summarise(budget = sum(budget), spend = sum(spend), revenue = sum(revenue),
+            spend_difference = sum(spend) - overall$spend,
+            revenue_difference = sum(revenue) - overall$revenue,
+            roas = sum(revenue) / sum(spend))
+```
+
+Channel totals reconcile to $35,126.79 spend and $149,735 revenue. The allocated budget totals $36,000. The overall ROAS is 4.26, CTR 4.03%, conversion rate 6.01% and CPA $13.62. The simulation reported second place among 30 participants by revenue.
+
+```{r}
+#| fig-alt: "Search ROAS 4.92, Shopping 3.31 and Display 3.03."
+channels |>
+  ggplot(aes(reorder(channel, roas), roas)) +
+  geom_col(fill = "#087f8c", width = .6) +
+  geom_text(aes(label = sprintf("%.2fx", roas)), hjust = -.12) +
+  coord_flip() + scale_y_continuous(limits = c(0, 5.7)) +
+  labs(x = NULL, y = "Reported revenue / ad spend") + theme_minimal()
+```
+
+Search produced 69.0% of revenue at 4.92x ROAS, compared with 3.31x for Shopping and 3.03x for Display. Search used 97.8% of its budget; Shopping nearly 100%; Display 75.5%.
+
+```{r}
+ads <- read_csv("../portfolio-data/buhi-round10-ads.csv", show_col_types = FALSE) |>
+  mutate(ctr = clicks / impressions, cvr = conversions / clicks,
+         roas = if_else(is.na(spend), NA_real_, revenue / spend))
+ads
+```
+
+The college backpack Search ad led Search revenue ($64,805); the travel duffel ad had the highest conversion rate among the four Search ads (9.31%). The small Display retargeting ad returned 4.31x on only three conversions, so its scalability is unproven.
+
+## Recommendation and limits
+
+Investigate a controlled incremental Search budget test while monitoring marginal returns and keeping Display's possible assist role in view. The simulator explicitly indicates that Display boosted Search and Shopping revenue. Reported channel ROAS is descriptive, not incremental or causal. No product margins, attribution model details or full Shopping ad-level data are available. Do not treat revenue less ad cost as real net profit.

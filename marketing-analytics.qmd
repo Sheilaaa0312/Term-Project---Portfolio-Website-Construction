@@ -1,0 +1,37 @@
+---
+title: "Marketing Analytics"
+subtitle: "From marketing questions to reproducible evidence"
+description: "Selected R, Quarto, SQL, GA4 and advertising analytics projects."
+listing:
+  contents:
+    - portfolio-projects/ao3-content-analysis.qmd
+    - portfolio-projects/buhi-report.qmd
+    - portfolio-projects/case31.qmd
+    - portfolio-projects/ga4-sample-report.qmd
+    - portfolio-projects/ga4-sql.qmd
+  type: grid
+  categories: true
+  sort: "title asc"
+  fields: [title, description, categories]
+  filter-ui: true
+  sort-ui: false
+---
+
+My SEO experience made me curious about the numbers behind marketing decisions. In graduate school, I have been learning how to use R, SQL and GA4 to explore customer behavior and explain what the results mean.
+
+::: {.portfolio-grid}
+::: {.portfolio-card}
+### R & tidyverse
+Data preparation, summaries, visualization and survey analysis.
+:::
+::: {.portfolio-card}
+### SQL & BigQuery
+Querying event-level data and exploring marketing performance.
+:::
+::: {.portfolio-card}
+### Quarto & GA4
+Reproducible reports, dashboards and measurement planning.
+:::
+:::
+
+Below are projects I have worked on individually or with my team. Each explains the question, the data, what I found (or plan to investigate), and what a marketer could do with the results.

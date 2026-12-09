@@ -1,0 +1,611 @@
+[
+  {
+    "objectID": "listings.html",
+    "href": "listings.html",
+    "title": "Browse My Work",
+    "section": "",
+    "text": "Here’s my CEP case study, the Case 31 dashboard, and the styling page. The case study is still in progress. The dashboard uses separate teaching data.\n\n\n\n\n\n\nProject\n\n\n\nWhat's inside\n\n\n\nSkills\n\n\n\n\n\n\n\n\nCase 31: Credit Union Member Experience\n\n\nEmployee ratings, service awareness, and loan perceptions from the Case 31 teaching data.\n\n\nR, Survey Analysis, Quarto\n\n\n\n\n\n\nPhD Orthodontics: Content and Patient Information\n\n\nMy competitor comparison and plans for the content audit and survey analysis. Work in progress.\n\n\nContent Research, Competitor Analysis, Research Design\n\n\n\n\n\n\nPortfolio Website Styling\n\n\nThe CSS and SCSS behind this site’s colors, note style, and project card.\n\n\nCSS, SCSS, Web Design\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "listings.html#pick-a-project",
+    "href": "listings.html#pick-a-project",
+    "title": "Browse My Work",
+    "section": "",
+    "text": "Here’s my CEP case study, the Case 31 dashboard, and the styling page. The case study is still in progress. The dashboard uses separate teaching data.\n\n\n\n\n\n\nProject\n\n\n\nWhat's inside\n\n\n\nSkills\n\n\n\n\n\n\n\n\nCase 31: Credit Union Member Experience\n\n\nEmployee ratings, service awareness, and loan perceptions from the Case 31 teaching data.\n\n\nR, Survey Analysis, Quarto\n\n\n\n\n\n\nPhD Orthodontics: Content and Patient Information\n\n\nMy competitor comparison and plans for the content audit and survey analysis. Work in progress.\n\n\nContent Research, Competitor Analysis, Research Design\n\n\n\n\n\n\nPortfolio Website Styling\n\n\nThe CSS and SCSS behind this site’s colors, note style, and project card.\n\n\nCSS, SCSS, Web Design\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "listings.html#what-does-a-listing-do",
+    "href": "listings.html#what-does-a-listing-do",
+    "title": "Browse My Work",
+    "section": "What Does a Listing Do?",
+    "text": "What Does a Listing Do?\nA listing collects links and descriptions into one place. Quarto can read that information from pages or from a YAML file. I used projects.yml for this small collection.\nWhen I add a project to that file and render again, Quarto adds it to the table. I still need to publish the updated site for visitors to see it."
+  },
+  {
+    "objectID": "listings.html#the-settings-i-used",
+    "href": "listings.html#the-settings-i-used",
+    "title": "Browse My Work",
+    "section": "The Settings I Used",
+    "text": "The Settings I Used\nlisting:\n  id: portfolio-examples\n  contents: projects.yml\n  type: table\n  fields: [title, description, categories]\n  sort: \"title\"\n  categories: true\ncontents points to my entries, type chooses the layout, and fields chooses the columns. The div named portfolio-examples puts the listing just below my introduction."
+  },
+  {
+    "objectID": "listings.html#add-a-project",
+    "href": "listings.html#add-a-project",
+    "title": "Browse My Work",
+    "section": "Add a Project",
+    "text": "Add a Project\nHere’s the dashboard entry from projects.yml:\n- title: \"Case 31: Credit Union Member Experience\"\n  path: case31-dashboard.html\n  description: \"Employee ratings, service awareness, and loan perceptions from the Case 31 teaching data.\"\n  categories: [R, Survey Analysis, Quarto]\nThe path is the page that opens when someone clicks the title. Categories let visitors browse by skill."
+  },
+  {
+    "objectID": "listings.html#why-i-chose-a-table",
+    "href": "listings.html#why-i-chose-a-table",
+    "title": "Browse My Work",
+    "section": "Why I Chose a Table",
+    "text": "Why I Chose a Table\n\n\n\nLayout\nWhere I’d use it\n\n\n\n\ntable\nA short list of projects that are easy to compare\n\n\ngrid\nProjects with useful preview images\n\n\ndefault\nBlog posts or entries with longer descriptions\n\n\n\nA table works for these three examples. My Marketing Analytics page uses a grid to highlight newer projects."
+  },
+  {
+    "objectID": "listings.html#resources-i-used",
+    "href": "listings.html#resources-i-used",
+    "title": "Browse My Work",
+    "section": "Resources I Used",
+    "text": "Resources I Used\n\nQuarto Listings\nEntries in a YAML file"
+  },
+  {
+    "objectID": "case-study.html",
+    "href": "case-study.html",
+    "title": "PhD Orthodontics | Content and Lead Generation Strategy",
+    "section": "",
+    "text": "Client consulting · Group 6 · Fall 2026 proposal phase completed\nMy responsibility: AO3 — Content and Lead Generation Strategy. The research and implementation phases are ongoing. This public-facing summary describes our project approach and my contributions; it does not disclose internal client records or claim completed impact."
+  },
+  {
+    "objectID": "case-study.html#business-challenge",
+    "href": "case-study.html#business-challenge",
+    "title": "PhD Orthodontics | Content and Lead Generation Strategy",
+    "section": "Business challenge",
+    "text": "Business challenge\nPhD Orthodontics wants to improve its digital marketing and support consultation inquiries. The project addresses website usability, SEO, content and lead generation, Google Ads, and consumer insights. My objective focuses on the information prospective patients need to evaluate treatments, compare providers, and decide whether to contact the practice. San Gabriel is the immediate focus; location-specific opportunities for Chino Hills will be considered as expansion plans become clearer."
+  },
+  {
+    "objectID": "case-study.html#my-contribution",
+    "href": "case-study.html#my-contribution",
+    "title": "PhD Orthodontics | Content and Lead Generation Strategy",
+    "section": "My contribution",
+    "text": "My contribution\nAs the AO3 researcher, I developed the content gap analysis framework, prepared the competitive analysis and research methods, and presented the competitive landscape, AO3 approach and data-informed marketing strategy during the fall proposal phase. I also contributed to the group’s research design and analysis planning. Our final proposal establishes the methods for the next phase rather than reporting completed content-gap findings or measured campaign impact."
+  },
+  {
+    "objectID": "case-study.html#research-questions-and-analytical-approach",
+    "href": "case-study.html#research-questions-and-analytical-approach",
+    "title": "PhD Orthodontics | Content and Lead Generation Strategy",
+    "section": "Research questions and analytical approach",
+    "text": "Research questions and analytical approach\n\n\n\n\n\n\n\n\nResearch question\nPlanned evidence and method\nDecision supported\n\n\n\n\nRQ1 — Consumer information needs: What potential information needs and decision barriers can be identified?\nOrthodontic literature, thematic coding of public reviews, supplementary search-term and eligible survey evidence\nIdentify topics to investigate\n\n\nRQ2 — Website content gaps: To what extent does the existing website address those needs, and which gaps should be prioritized?\nWebsite content audit, structured coverage and clarity assessment, competitor benchmarking\nIdentify missing, incomplete or unclear content\n\n\nRQ3 — Content and lead-generation performance: How do engagement and consultation-related action rates vary by content category?\nDescriptive analysis of validated GA4 data; aggregate inquiry records if available\nInform content priorities and measurement"
+  },
+  {
+    "objectID": "case-study.html#preliminary-competitive-benchmarking",
+    "href": "case-study.html#preliminary-competitive-benchmarking",
+    "title": "PhD Orthodontics | Content and Lead Generation Strategy",
+    "section": "Preliminary competitive benchmarking",
+    "text": "Preliminary competitive benchmarking\nI compared the public-facing content and positioning of PhD Orthodontics, Valley Smiles Orthodontics, and San Marino Orthodontics. The proposal identifies the following areas to investigate; they are not confirmed website-wide gaps.\n\n\n\n\n\n\n\n\nBenchmark dimension\nObservation from proposal-stage review\nQuestion for the audit\n\n\n\n\nProvider positioning\nPhD emphasizes research expertise and craniofacial specialization.\nIs this expertise communicated clearly to prospective patients?\n\n\nTreatment information\nCompetitor pages provide examples of treatment guidance and educational resources.\nAre treatment choices, steps and expectations sufficiently explained?\n\n\nPayment and consultation guidance\nCompetitors offer examples of financial information, consultation forms and patient resources.\nCan visitors understand payment options and the next step toward a consultation?\n\n\n\nCompetitor coverage is a benchmark, not evidence that a particular page increases consultation bookings."
+  },
+  {
+    "objectID": "case-study.html#content-gap-analysis-how-the-audit-will-work",
+    "href": "case-study.html#content-gap-analysis-how-the-audit-will-work",
+    "title": "PhD Orthodontics | Content and Lead Generation Strategy",
+    "section": "Content Gap Analysis: how the audit will work",
+    "text": "Content Gap Analysis: how the audit will work\nThe unit of analysis is one information topic on one webpage. The inventory will record practice, page title, URL, page type, review date and accessibility status.\n\n\n\n\n\n\n\nCoverage score\nMeaning\n\n\n\n\n0 — Absent\nRelevant topic is not addressed.\n\n\n1 — Brief\nTopic is mentioned but not sufficiently explained.\n\n\n2 — Explained\nSubstantive explanation helps answer a likely patient question.\n\n\n\nClarity will be recorded separately from coverage. Inaccessible pages and nonapplicable topics will not be scored as zero. A website-level gap will be assessed only after reviewing other relevant pages. The strongest documented coverage informs website-level comparisons. The final written proposal specifies a single AO3 coder using a documented codebook; intercoder reliability will not be assessed, and researcher judgment is a limitation.\nDownload the blank audit template · View the analytics methodology and codebook"
+  },
+  {
+    "objectID": "case-study.html#from-evidence-to-marketing-decisions",
+    "href": "case-study.html#from-evidence-to-marketing-decisions",
+    "title": "PhD Orthodontics | Content and Lead Generation Strategy",
+    "section": "From evidence to marketing decisions",
+    "text": "From evidence to marketing decisions\nThe planned content priority matrix will combine information needs, documented coverage and clarity, competitor examples, validated behavioral context and client priorities. The resulting content roadmap may include treatment pages, FAQs, educational resources, financial information, provider information, consultation guidance and relevant calls to action. These are candidate deliverables, not finalized recommendations.\nSelected changes will require client approval and feasibility review. Post-implementation evaluation will compare validated engagement and consultation-related actions across comparable periods. Changes in traffic, tracking and other marketing activity will be considered before interpreting any observed differences."
+  },
+  {
+    "objectID": "case-study.html#project-status-and-limitations",
+    "href": "case-study.html#project-status-and-limitations",
+    "title": "PhD Orthodontics | Content and Lead Generation Strategy",
+    "section": "Project status and limitations",
+    "text": "Project status and limitations\n\nCompleted in fall: competitive comparison, proposal-stage research design, and proposal presentation.\nNext phase: systematic audit and thematic coding, analysis of suitable validated data, content prioritization and client-approved implementation.\nSurvey analysis depends on appropriate research authorization, eligibility and data quality; no survey findings are reported here.\nConsultation-related events do not necessarily represent actual bookings; actual inquiry attribution requires reliable linkage.\n\nSource: Group 6, PhD Orthodontics CEP proposal and written report, Fall 2026, especially the AO3 objectives, competitive analysis, Chapter 3 methods and AO3 data analysis table. This is an individual summary of my role in a collaborative project.\nBack to Digital Marketing"
+  },
+  {
+    "objectID": "dashboard.html",
+    "href": "dashboard.html",
+    "title": "Case 31: Credit Union Dashboard",
+    "section": "",
+    "text": "How do members rate employees? Which services do they know about or use? I used the Case 31 Employees Federal Credit Union data to explore these questions in R and build my first dashboard for this module.\nOpen the dashboard"
+  },
+  {
+    "objectID": "dashboard.html#what-do-members-think",
+    "href": "dashboard.html#what-do-members-think",
+    "title": "Case 31: Credit Union Dashboard",
+    "section": "",
+    "text": "How do members rate employees? Which services do they know about or use? I used the Case 31 Employees Federal Credit Union data to explore these questions in R and build my first dashboard for this module.\nOpen the dashboard"
+  },
+  {
+    "objectID": "dashboard.html#whats-inside",
+    "href": "dashboard.html#whats-inside",
+    "title": "Case 31: Credit Union Dashboard",
+    "section": "What’s Inside",
+    "text": "What’s Inside\n\n\n\n\n\n\n\nPage\nWhat you’ll find\n\n\n\n\nMember Experience\nEmployee ratings, overall ratings, loan status, and rate perceptions\n\n\nService Awareness\nAwareness and use of 14 credit union services\n\n\nData Notes\nThe source, response scales, and how I handled missing answers\n\n\n\nThe workbook has 128 records. The average employee rating is 4.21 out of 5. For the overall management and operation question, 102 of 121 valid answers (84.3%) are good or excellent.\nThose overall results look positive, but the employee chart shows that availability has lower agreement than courtesy or helpfulness. I’d want to ask about that difference before suggesting a change.\n\n\n\n\n\n\nNoteA quick note on the scales\n\n\n\nA higher employee rating is favorable. A higher borrowing-rate score means someone thinks the rate is high. They answer different questions, so I show them separately."
+  },
+  {
+    "objectID": "dashboard.html#how-i-put-it-together",
+    "href": "dashboard.html#how-i-put-it-together",
+    "title": "Case 31: Credit Union Dashboard",
+    "section": "How I Put It Together",
+    "text": "How I Put It Together\nI read the Excel file with read_excel(), then used pivot_longer(), count(), and summarise() to prepare the chart data. I made the plots with ggplot2 and the tables with knitr::kable().\nThe dashboard uses headings for its pages and rows, value boxes for the main numbers, and tabs for the extra detail. The code runs when I render the file. Visitors can switch pages and tabs in the HTML output."
+  },
+  {
+    "objectID": "dashboard.html#about-the-data",
+    "href": "dashboard.html#about-the-data",
+    "title": "Case 31: Credit Union Dashboard",
+    "section": "About the Data",
+    "text": "About the Data\nThese are course teaching data, separate from my CEP. I used the prepared columns and the instructor’s coding notes. The dashboard’s Data Notes explain missing answers and a difference between the workbook’s record count and the count described in the printed case.\nSource: Jae Min Jung, Employees Federal Credit Union Case, CC BY 4.0. I adapted the prepared data into this dashboard."
+  },
+  {
+    "objectID": "dashboard.html#my-cep-work",
+    "href": "dashboard.html#my-cep-work",
+    "title": "Case 31: Credit Union Dashboard",
+    "section": "My CEP Work",
+    "text": "My CEP Work\nMy client project is about content and lead generation for PhD Orthodontics. The case study covers the competitor comparison I’ve done and the audit and survey work I’m planning.\nRead my CEP case study"
+  },
+  {
+    "objectID": "dashboard.html#resources-i-used",
+    "href": "dashboard.html#resources-i-used",
+    "title": "Case 31: Credit Union Dashboard",
+    "section": "Resources I Used",
+    "text": "Resources I Used\n\nQuarto dashboard layout\nQuarto dashboard data display"
+  },
+  {
+    "objectID": "portfolio-projects/ga4-sql.html",
+    "href": "portfolio-projects/ga4-sql.html",
+    "title": "GA4 event data with BigQuery SQL",
+    "section": "",
+    "text": "How can event-level data help marketers understand acquisition, engagement and purchase behavior?"
+  },
+  {
+    "objectID": "portfolio-projects/ga4-sql.html#business-question",
+    "href": "portfolio-projects/ga4-sql.html#business-question",
+    "title": "GA4 event data with BigQuery SQL",
+    "section": "",
+    "text": "How can event-level data help marketers understand acquisition, engagement and purchase behavior?"
+  },
+  {
+    "objectID": "portfolio-projects/ga4-sql.html#work-completed",
+    "href": "portfolio-projects/ga4-sql.html#work-completed",
+    "title": "GA4 event data with BigQuery SQL",
+    "section": "Work completed",
+    "text": "Work completed\nMy SQL coursework explores Google Analytics event data using BigQuery. The source repositories document the queries and original outputs. I use these exercises to practice filtering events, aggregating records, and defining appropriate denominators rather than relying on raw event totals alone.\nGA4 SQL pack\nSQL learning portfolio · GA4 lecture 1 · GA4 lecture 2"
+  },
+  {
+    "objectID": "portfolio-projects/ga4-sql.html#my-individual-sql-example-which-events-were-most-common",
+    "href": "portfolio-projects/ga4-sql.html#my-individual-sql-example-which-events-were-most-common",
+    "title": "GA4 event data with BigQuery SQL",
+    "section": "My individual SQL example: which events were most common?",
+    "text": "My individual SQL example: which events were most common?\nFor my GA4-4 assignment, I queried the same public sample for November 1–7, 2020. I grouped events by name and counted event rows and distinct observed user IDs. Here is one of my eight queries and its top five results.\nSELECT\n  event_name,\n  COUNT(*) AS event_count,\n  COUNT(DISTINCT user_pseudo_id) AS user_count\nFROM `bigquery-public-data.ga4_obfuscated_sample_ecommerce.events_*`\nWHERE _TABLE_SUFFIX BETWEEN '20201101' AND '20201107'\nGROUP BY event_name\nORDER BY event_count DESC;\n\n\n\nEvent\nEvent count\nObserved user IDs\n\n\n\n\npage_view\n101,490\n19,902\n\n\nuser_engagement\n91,167\n16,210\n\n\nscroll\n36,618\n12,016\n\n\nview_item\n33,746\n4,937\n\n\nsession_start\n25,141\n19,894\n\n\n\nPage views were the most common recorded activity. However, a person can trigger multiple events, and these ID counts are not necessarily distinct people. The one-week results are separate from the three-month team analysis below.\nSee all eight SQL queries and original results."
+  },
+  {
+    "objectID": "portfolio-projects/ga4-sql.html#measurement-principle",
+    "href": "portfolio-projects/ga4-sql.html#measurement-principle",
+    "title": "GA4 event data with BigQuery SQL",
+    "section": "Measurement principle",
+    "text": "Measurement principle\nEvent counts, users, and sessions answer different questions. Before comparing channels, verify the scope of attribution, the date range, and whether purchase events are deduplicated appropriately. Course/sample results are not traffic from this portfolio."
+  },
+  {
+    "objectID": "portfolio-projects/case31.html",
+    "href": "portfolio-projects/case31.html",
+    "title": "Credit union member experience",
+    "section": "",
+    "text": "How can a credit union understand member evaluations of employees, operations and available services?"
+  },
+  {
+    "objectID": "portfolio-projects/case31.html#business-question",
+    "href": "portfolio-projects/case31.html#business-question",
+    "title": "Credit union member experience",
+    "section": "",
+    "text": "How can a credit union understand member evaluations of employees, operations and available services?"
+  },
+  {
+    "objectID": "portfolio-projects/case31.html#data-and-method",
+    "href": "portfolio-projects/case31.html#data-and-method",
+    "title": "Credit union member experience",
+    "section": "Data and method",
+    "text": "Data and method\nThe existing dashboard uses the prepared Case 31 workbook (128 records), with item-specific valid response denominators. It summarizes employee and operational ratings, overall evaluation, and service awareness. This is course teaching data, not an original survey conducted by me.\nOpen dashboard and data notes View interactive dashboard"
+  },
+  {
+    "objectID": "portfolio-projects/case31.html#further-coursework",
+    "href": "portfolio-projects/case31.html#further-coursework",
+    "title": "Credit union member experience",
+    "section": "Further coursework",
+    "text": "Further coursework\n\nMeasurement model assessment source\nStructural model and hypothesis testing source\n\nInterpret model results only from their original outputs and instructor-reviewed analyses. The dashboard is descriptive and does not establish causality."
+  },
+  {
+    "objectID": "portfolio-projects/ao3-content-analysis.html",
+    "href": "portfolio-projects/ao3-content-analysis.html",
+    "title": "Content gap analysis and lead-generation measurement",
+    "section": "",
+    "text": "Note\n\n\n\nResearch design — not completed analysis. This page documents my AO3 methodology from the final fall proposal. No private client data, participant records or fabricated findings are included."
+  },
+  {
+    "objectID": "portfolio-projects/ao3-content-analysis.html#analytical-framework",
+    "href": "portfolio-projects/ao3-content-analysis.html#analytical-framework",
+    "title": "Content gap analysis and lead-generation measurement",
+    "section": "Analytical framework",
+    "text": "Analytical framework\nContent Gap Analysis is the primary framework, supported by structured assessment of coverage and clarity. I plan to triangulate potential information needs (RQ1), website content gaps (RQ2), and validated content engagement and consultation-related behavior (RQ3). Read the full project summary."
+  },
+  {
+    "objectID": "portfolio-projects/ao3-content-analysis.html#audit-data-dictionary",
+    "href": "portfolio-projects/ao3-content-analysis.html#audit-data-dictionary",
+    "title": "Content gap analysis and lead-generation measurement",
+    "section": "Audit data dictionary",
+    "text": "Audit data dictionary\nDownload the blank page-topic coding CSV. It contains headers only, ready for authorized data collection. One row represents one page-topic assessment.\n\n\n\n\n\n\n\nField\nDefinition / allowable values\n\n\n\n\npractice\nPractice identifier or name\n\n\npage_title, page_url\nPage title and public URL\n\n\npage_type\nPurpose of webpage (treatment, FAQ, provider, financial, etc.)\n\n\naccess_date\nReview date, YYYY-MM-DD\n\n\naccessibility_status\nAccessible / inaccessible\n\n\ntopic\nInformation topic defined in the codebook\n\n\napplicable\nYes / no; whether topic is relevant to this page\n\n\ncoverage_score\n0 absent, 1 brief, 2 explained; blank if inaccessible or nonapplicable\n\n\nclarity_notes\nSeparate notes about unexplained terminology or confusing/incomplete wording\n\n\nsupporting_excerpt\nMinimal supporting evidence for coding (for authorized research use)\n\n\ncoding_notes\nAmbiguities, coding decisions or other context"
+  },
+  {
+    "objectID": "portfolio-projects/ao3-content-analysis.html#planned-descriptive-analysis",
+    "href": "portfolio-projects/ao3-content-analysis.html#planned-descriptive-analysis",
+    "title": "Content gap analysis and lead-generation measurement",
+    "section": "Planned descriptive analysis",
+    "text": "Planned descriptive analysis\nCompare coverage frequencies by practice and topic using eligible page-topic records. At website level, use the strongest documented coverage by topic and retain page-level weaknesses separately. Code public reviews thematically; count each eligible review once per theme, allowing multiple themes per review. Percentages may exceed 100% across themes. The final proposal specifies a single coder; no intercoder reliability test is planned."
+  },
+  {
+    "objectID": "portfolio-projects/ao3-content-analysis.html#ga4-measurement-definitions",
+    "href": "portfolio-projects/ao3-content-analysis.html#ga4-measurement-definitions",
+    "title": "Content gap analysis and lead-generation measurement",
+    "section": "GA4 measurement definitions",
+    "text": "GA4 measurement definitions\n\n\n\n\n\n\n\nMeasure\nInterpretation / calculation\n\n\n\n\nPage views\nRecorded content exposure; not unique people\n\n\nLanding sessions\nSessions beginning on a page or category\n\n\nEngagement rate\nEngaged sessions divided by compatible session counts\n\n\nAverage engagement time per session\nCompatible total engagement time divided by sessions\n\n\nConsultation-related action rate\nEligible sessions with a validated action divided by eligible sessions under the same category and scope\n\n\n\nKeep preliminary actions, such as CTA clicks or form starts, separate from validated successful consultation requests. Do not attribute all session behavior to every page viewed. Actual inquiries or bookings require independently validated outcome data and reliable linkage. Detailed session-level analysis depends on appropriate data and tracking quality."
+  },
+  {
+    "objectID": "portfolio-projects/ao3-content-analysis.html#planned-priority-classification",
+    "href": "portfolio-projects/ao3-content-analysis.html#planned-priority-classification",
+    "title": "Content gap analysis and lead-generation measurement",
+    "section": "Planned priority classification",
+    "text": "Planned priority classification\n\n\n\n\n\n\n\nPriority\nDecision rule\n\n\n\n\nHigh\nSubstantial gap or clarity issue and strong relevance evidence\n\n\nMedium\nDocumented issue with less urgency or weaker evidence\n\n\nLow\nAdequate coverage and clarity, with no substantial documented gap\n\n\nPending assessment\nInsufficient or conflicting evidence\n\n\n\nThe matrix is a decision-support tool, not a statistically validated scoring model. Low traffic alone is not evidence of low demand or low priority. No priority ratings have been assigned here.\nSource: Group 6 fall 2026 CEP written proposal, AO3 objectives, secondary-data methods, GA4 methods and AO3 data analysis table. The template is my proposed working format, not a completed research dataset."
+  },
+  {
+    "objectID": "presentation.html",
+    "href": "presentation.html",
+    "title": "Advertising Performance",
+    "section": "",
+    "text": "My presentation asks a simple question: where should the next ad dollar go? I compare my Round 10 Search, Shopping and Display results, then explain what I would test before changing the budget. It is designed for a paid-media manager reviewing campaign performance.\nOpen full presentation Read reproducible report and codebook\nSlide source on GitHub (after publishing)"
+  },
+  {
+    "objectID": "presentation.html#how-i-styled-the-slides",
+    "href": "presentation.html#how-i-styled-the-slides",
+    "title": "Advertising Performance",
+    "section": "How I styled the slides",
+    "text": "How I styled the slides\nThe presentation uses the same navy and teal palette as my website. SCSS variables set the deck-wide theme, while CSS classes style the metric and conclusion elements.\n\nTheme variablesCustom classesRevealJS features\n\n\n$body-bg: #f8fafb;\n$body-color: #243746;\n$presentation-heading-color: #183f52;\n$link-color: #087f8c;\n\n\n.metric-big {\n  color: #087f8c;\n  font-size: 2.8em;\n  font-weight: 750;\n}\n\n\n\nTwo-column layout for comparing values.\nR-generated chart using the same CSV as the report.\nSlide numbers, presenter notes, and a final decision slide.\nKeyboard navigation and fullscreen viewing.\n\n\n\n\nTheme source · CSS source · GitHub project"
+  },
+  {
+    "objectID": "marketing-analytics.html",
+    "href": "marketing-analytics.html",
+    "title": "Marketing Analytics",
+    "section": "",
+    "text": "My SEO experience made me curious about the numbers behind marketing decisions. In graduate school, I have been learning how to use R, SQL and GA4 to explore customer behavior and explain what the results mean.\n\n\nR & tidyverse\nData preparation, summaries, visualization and survey analysis.\n\n\nSQL & BigQuery\nQuerying event-level data and exploring marketing performance.\n\n\nQuarto & GA4\nReproducible reports, dashboards and measurement planning.\n\n\nBelow are projects I have worked on individually or with my team. Each explains the question, the data, what I found (or plan to investigate), and what a marketer could do with the results.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\n\n\n\nBuhi: Revenue and advertising efficiency\n\n\n\nR\n\nPaid Media\n\nSimulation\n\n\n\nIndividual Round 10 simulation analysis across Search, Display, and Shopping.\n\n\n\n\n\n\n\n\n\nContent gap analysis and lead-generation measurement\n\n\n\nContent Analysis\n\nGA4\n\nResearch Design\n\nCapstone\n\n\n\nA structured content coding and GA4 measurement plan for my orthodontics capstone objective; research in progress.\n\n\n\n\n\n\n\n\n\nCredit union member experience\n\n\n\nR\n\nDashboard\n\nSurvey Research\n\n\n\nExplore service ratings, awareness and usage using a Case 31 teaching dataset.\n\n\n\n\n\n\n\n\n\nGA4 ecommerce traffic and purchase behavior\n\n\n\nGA4\n\nBigQuery\n\nR\n\nWeb Analytics\n\n\n\nReproducible summaries from a public historical GA4 sample; Group 6 collaborative coursework.\n\n\n\n\n\n\n\n\n\nGA4 event data with BigQuery SQL\n\n\n\nSQL\n\nBigQuery\n\nGA4\n\n\n\nSQL coursework and marketing measurement using GA4 event data.\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Xueying Luo (Sheila)",
+    "section": "",
+    "text": "SEO · CONTENT STRATEGY · MARKETING ANALYTICS\nHi, I’m Sheila.\nI’m a graduate student in Digital Marketing at Cal Poly Pomona, with a background in Economics and Book & Media Studies from the University of Toronto. My internships introduced me to SEO, content planning and social media. Now I’m learning how to use data to understand what works, what doesn’t, and what marketers can do next.\nI’m interested in marketing analytics and search-focused roles where I can combine research, creativity and data.\nExplore my work View my résumé"
+  },
+  {
+    "objectID": "index.html#a-few-highlights",
+    "href": "index.html#a-few-highlights",
+    "title": "Xueying Luo (Sheila)",
+    "section": "A few highlights",
+    "text": "A few highlights\n\n\n60\nArticles I contributed to through SEO research and content planning\n\n\n41\nBacklinks secured through website research and outreach\n\n\n350+\nCreator profiles researched for influencer outreach\n\n\n2nd / 30\nFinal-round revenue ranking in the Buhi advertising simulation"
+  },
+  {
+    "objectID": "index.html#featured-projects",
+    "href": "index.html#featured-projects",
+    "title": "Xueying Luo (Sheila)",
+    "section": "Featured projects",
+    "text": "Featured projects\n\n\nCLIENT PROJECT · IN PROGRESS\n\nPhD Orthodontics\nI’m working on content and lead generation for an orthodontic practice as part of my graduate capstone. My focus is on the information patients need before reaching out.\nExplore the case study\n\n\n\nPUBLIC SAMPLE DATA · SQL & R\n\nGA4 ecommerce analytics\nExplore website traffic, purchasing sessions and the customer journey using Google’s historical ecommerce sample. Includes my own SQL coursework and a separate team analysis.\nExplore web analytics\n\n\n\nCLASS SIMULATION · PAID MEDIA\n\nBuhi advertising performance\nI finished Round 10 with $149,735 in simulated revenue and 4.26× ROAS. I compare the three advertising channels to see where the next ad dollar might go.\nView the presentation"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Xueying Luo (Sheila)",
+    "section": "Education",
+    "text": "Education\nCal Poly Pomona — M.S. in Digital Marketing, Marketing Analytics track (expected 2027)\nUniversity of Toronto — Honours B.A., double major in Economics and Book & Media Studies (2026)"
+  },
+  {
+    "objectID": "index.html#skills-i-bring-to-the-table",
+    "href": "index.html#skills-i-bring-to-the-table",
+    "title": "Xueying Luo (Sheila)",
+    "section": "Skills I bring to the table",
+    "text": "Skills I bring to the table\n\n\n\n\n\n\n\nDigital marketing\nAnalytics & reporting\n\n\n\n\nKeyword research, content briefs, link building\nR, tidyverse, data visualization\n\n\nCompetitive research, social content planning\nSQL, BigQuery, GA4\n\n\nAhrefs, Semrush, Similarweb, WordPress\nQuarto, dashboards, survey research"
+  },
+  {
+    "objectID": "index.html#selected-certificates",
+    "href": "index.html#selected-certificates",
+    "title": "Xueying Luo (Sheila)",
+    "section": "Selected certificates",
+    "text": "Selected certificates\n\nGoogle Analytics Certification (2026) — Google\nGenerative AI for Marketing Professional Certificate — American Marketing Association\nIntroduction to SQL — DataCamp"
+  },
+  {
+    "objectID": "index.html#lets-connect",
+    "href": "index.html#lets-connect",
+    "title": "Xueying Luo (Sheila)",
+    "section": "Let’s connect",
+    "text": "Let’s connect\nThanks for stopping by! I’m interested in opportunities in marketing analytics, SEO and content strategy, and I’d be happy to connect.\nLinkedIn · GitHub · Email"
+  },
+  {
+    "objectID": "digital-marketing.html",
+    "href": "digital-marketing.html",
+    "title": "Digital Marketing",
+    "section": "",
+    "text": "I enjoy figuring out what people are looking for, creating content that answers their questions, and finding ways to measure whether it is helping. Here are a few projects that have shaped how I approach digital marketing."
+  },
+  {
+    "objectID": "digital-marketing.html#seo-and-content-growth",
+    "href": "digital-marketing.html#seo-and-content-growth",
+    "title": "Digital Marketing",
+    "section": "SEO and content growth",
+    "text": "SEO and content growth\n\nINTERNSHIP · 2025\n\nBeautyPlus & AirBrush — International SEO\nDuring my SEO internship at Pixocial, I worked on content for international search markets, especially Vietnam. I researched keywords, developed content briefs, reviewed rankings and looked for opportunities to strengthen internal and external links.\n\n\n40+\nContent briefs\n\n\n3,000+\nDaily blog views reported for the content\n\n\n80%\nTargeted articles with improved rankings after updates\n\n\nOne of the most interesting parts of the internship was revisiting content after a Google algorithm update. It taught me that SEO isn’t just about publishing new articles. Sometimes the best opportunity is improving an existing page, making it easier to find and more useful to readers."
+  },
+  {
+    "objectID": "digital-marketing.html#social-media-and-pre-launch-marketing",
+    "href": "digital-marketing.html#social-media-and-pre-launch-marketing",
+    "title": "Digital Marketing",
+    "section": "Social media and pre-launch marketing",
+    "text": "Social media and pre-launch marketing\n\nINTERNSHIP · 2026\n\nTesee — AI smart glasses\nI researched competing Kickstarter campaigns, helped plan social content and worked with photographers and designers on marketing assets. I also built a list of more than 350 potential creators for future influencer outreach.\nThis experience helped me understand how product positioning, audience research and creative execution fit together. The creator list was a planning resource, not a record of completed partnerships."
+  },
+  {
+    "objectID": "digital-marketing.html#client-consulting",
+    "href": "digital-marketing.html#client-consulting",
+    "title": "Digital Marketing",
+    "section": "Client consulting",
+    "text": "Client consulting\n\nGRADUATE CAPSTONE · IN PROGRESS\n\nPhD Orthodontics — Content and lead generation\nWhat questions do people have before choosing an orthodontic provider? My role in Group 6’s capstone is to explore how the practice’s website can better answer those questions. I completed competitive benchmarking and developed the research approach for content gap analysis during our fall proposal phase. The full audit and analysis are still in progress.\nRead my case study · Explore the methodology\n\n\n\nTEAM COURSE PROJECT · MARKETING PLAN\n\nGolf Performance Lab — Digital marketing plan\nMy team developed a digital marketing plan for an indoor golf training business. I worked on business challenges and positioning, looking at how the studio communicates the value of personalized coaching, advanced technology, transparent pricing and flexible training options.\nMy recommendations focused on making those benefits easier to understand online, improving customer-data organization and tracking marketing performance before expanding promotions. These are proposed improvements, not measured client outcomes."
+  },
+  {
+    "objectID": "digital-marketing.html#paid-advertising",
+    "href": "digital-marketing.html#paid-advertising",
+    "title": "Digital Marketing",
+    "section": "Paid advertising",
+    "text": "Paid advertising\n\nCLASSROOM SIMULATION · STUKENT\n\nBuhi — Campaign optimization\nI finished second out of 30 participants on the Round 10 revenue leaderboard, generating $149,735 in simulated revenue with 4.26× ROAS. I worked with Search, Shopping and Display ads and learned why looking at revenue alone can be misleading. Search had the strongest reported ROAS, but Display may have helped other channels perform better.\nRead the analysis · Watch the presentation"
+  },
+  {
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Résumé",
+    "section": "",
+    "text": "Xueying Luo (Sheila) · Digital Marketing & Marketing Analytics\nEmail · LinkedIn · GitHub\nDownload my Vitae résumé (PDF)"
+  },
+  {
+    "objectID": "resume.html#education",
+    "href": "resume.html#education",
+    "title": "Résumé",
+    "section": "Education",
+    "text": "Education\nCalifornia State Polytechnic University, Pomona — M.S. in Digital Marketing, Marketing Analytics track, August 2026–August 2027 (expected)\nUniversity of Toronto — Honours Bachelor of Arts, double major in Economics and Book & Media Studies, September 2022–June 2026"
+  },
+  {
+    "objectID": "resume.html#internship-experience",
+    "href": "resume.html#internship-experience",
+    "title": "Résumé",
+    "section": "Internship experience",
+    "text": "Internship experience\n\nSocial Media Specialist Intern — Tesee, Inc. | March–August 2026\n\nBenchmarked 5+ AI smart-glasses Kickstarter campaigns and competitor websites and social channels to inform pre-launch marketing.\nPlanned social content and creative requirements for Facebook and Instagram, including a product-trailer storyboard.\nCoordinated with 20+ photography studios and 15+ graphic designers and supported production of 20 lifestyle product photos.\nBuilt a database of 350+ Instagram and TikTok creator profiles for future outreach.\n\n\n\nSEO Intern — Pixocial (Meitu subsidiary) | May–December 2025\n\nResearched Vietnamese-market keywords, developed 40+ content briefs and contributed to 60 published articles for BeautyPlus and AirBrush. The content reached 3,000+ daily blog views.\nRe-optimized declining content following a Google algorithm update; rankings improved for 80% of the targeted articles.\nScreened 2,000+ websites and sent 1,400 outreach emails, securing 41 backlinks. Drafted 40+ guest-post outlines and produced 20+ AI-assisted articles.\nOptimized internal linking across 51 English, Vietnamese and Thai webpages.\nSupported 20+ product tutorial posts on TikTok and Lemon8; the TikTok content accumulated 180,000+ views.\n\n\n\nProject Associate Intern — DDI China (Shanghai) Co., Ltd | May–July 2024\n\nSupported talent-assessment projects, assisted 30+ candidates and organized 200+ assessment records.\nCollaborated with project managers and IT teams to troubleshoot systems, prepare materials and support on-site project execution."
+  },
+  {
+    "objectID": "resume.html#skills",
+    "href": "resume.html#skills",
+    "title": "Résumé",
+    "section": "Skills",
+    "text": "Skills\nMarketing: SEO, keyword research, content planning, competitor research, backlink outreach, creator research, Ahrefs, Semrush, Similarweb and WordPress.\nAnalytics: R, tidyverse, SQL, BigQuery, GA4, Quarto, Excel, survey research and data visualization."
+  },
+  {
+    "objectID": "resume.html#selected-certifications",
+    "href": "resume.html#selected-certifications",
+    "title": "Résumé",
+    "section": "Selected certifications",
+    "text": "Selected certifications\n\n\n\nCredential\nIssuer / date\n\n\n\n\nGoogle Analytics Certification (2026)\nGoogle\n\n\nGenerative AI for Marketing Professional Certificate\nAmerican Marketing Association · September 2026\n\n\nIntroduction to SQL\nDataCamp · September 2026\n\n\n\nAdditional graduate coursework includes Google Ads Search, digital advertising, email marketing, Excel PivotTables, BigQuery and research ethics training."
+  },
+  {
+    "objectID": "resume.html#selected-projects",
+    "href": "resume.html#selected-projects",
+    "title": "Résumé",
+    "section": "Selected projects",
+    "text": "Selected projects\n\nPhD Orthodontics — Content and lead generation\nGolf Performance Lab — Digital marketing plan\nGA4 ecommerce analytics\nBuhi advertising performance"
+  },
+  {
+    "objectID": "ga4-sample.html",
+    "href": "ga4-sample.html",
+    "title": "Website Traffic & Ecommerce Analytics",
+    "section": "",
+    "text": "I wanted to understand how people move through an ecommerce website, from browsing products to making a purchase. I used Google’s public GA4 sample data. This page combines my individual SQL coursework with a separate Group 6 team analysis. Neither represents traffic from my portfolio or our orthodontics client."
+  },
+  {
+    "objectID": "ga4-sample.html#my-individual-sql-example-which-events-were-most-common",
+    "href": "ga4-sample.html#my-individual-sql-example-which-events-were-most-common",
+    "title": "Website Traffic & Ecommerce Analytics",
+    "section": "My individual SQL example: which events were most common?",
+    "text": "My individual SQL example: which events were most common?\nFor my GA4-4 assignment, I queried the same public sample for November 1–7, 2020. I grouped events by name and counted event rows and distinct observed user IDs. Here is one of my eight queries and its top five results.\nSELECT\n  event_name,\n  COUNT(*) AS event_count,\n  COUNT(DISTINCT user_pseudo_id) AS user_count\nFROM `bigquery-public-data.ga4_obfuscated_sample_ecommerce.events_*`\nWHERE _TABLE_SUFFIX BETWEEN '20201101' AND '20201107'\nGROUP BY event_name\nORDER BY event_count DESC;\n\n\n\nEvent\nEvent count\nObserved user IDs\n\n\n\n\npage_view\n101,490\n19,902\n\n\nuser_engagement\n91,167\n16,210\n\n\nscroll\n36,618\n12,016\n\n\nview_item\n33,746\n4,937\n\n\nsession_start\n25,141\n19,894\n\n\n\nPage views were the most common recorded activity. However, a person can trigger multiple events, and these ID counts are not necessarily distinct people. The one-week results are separate from the three-month team analysis below.\nSee all eight SQL queries and original results."
+  },
+  {
+    "objectID": "ga4-sample.html#customer-journey-team-analysis-november-2020january-2021",
+    "href": "ga4-sample.html#customer-journey-team-analysis-november-2020january-2021",
+    "title": "Website Traffic & Ecommerce Analytics",
+    "section": "Customer journey (team analysis, November 2020–January 2021)",
+    "text": "Customer journey (team analysis, November 2020–January 2021)\n\n\n\n\n\n\n\n\n\nThe group validated 4,848 purchasing sessions out of 360,129 sessions. In the separate ordered user-ID funnel, 2,833 of 61,252 product viewers reached purchase after the intermediate stages. These two rates are not interchangeable. The largest observed drop-off suggests investigating product information and add-to-cart usability.\nReproducible report, codebook and data"
+  },
+  {
+    "objectID": "ga4-sample.html#do-purchase-rates-differ-by-segment",
+    "href": "ga4-sample.html#do-purchase-rates-differ-by-segment",
+    "title": "Website Traffic & Ecommerce Analytics",
+    "section": "Do purchase rates differ by segment?",
+    "text": "Do purchase rates differ by segment?\n\n\n\n\n\n\n\n\n\nDecember had the highest purchase rate among these selected segments. Organic here refers to first-user medium, not the source of the purchasing session. These groups overlap, so I would use them to guide further investigation, not to claim that one channel caused more purchases."
+  },
+  {
+    "objectID": "ga4-sample.html#data-quality-and-transfer-to-client-work",
+    "href": "ga4-sample.html#data-quality-and-transfer-to-client-work",
+    "title": "Website Traffic & Ecommerce Analytics",
+    "section": "Data quality and transfer to client work",
+    "text": "Data quality and transfer to client work\nThe public sample covers November 2020 through January 2021. Missing landing pages and obfuscated acquisition labels limit interpretation. The Group 6 technical workflow demonstrated how to validate session counts and rates before reporting; a real consultation funnel requires separately verified events and outcomes.\nThis case uses historical public ecommerce data, not traffic from my portfolio. Personal website tracking has not been configured; using this case in place of that assignment requirement is subject to instructor approval."
+  },
+  {
+    "objectID": "portfolio-projects/buhi-report.html",
+    "href": "portfolio-projects/buhi-report.html",
+    "title": "Buhi: Revenue and advertising efficiency",
+    "section": "",
+    "text": "Which advertising channel generated the most reported revenue per dollar of actual spend, and what should a manager investigate before reallocating the next budget?"
+  },
+  {
+    "objectID": "portfolio-projects/buhi-report.html#business-question",
+    "href": "portfolio-projects/buhi-report.html#business-question",
+    "title": "Buhi: Revenue and advertising efficiency",
+    "section": "",
+    "text": "Which advertising channel generated the most reported revenue per dollar of actual spend, and what should a manager investigate before reallocating the next budget?"
+  },
+  {
+    "objectID": "portfolio-projects/buhi-report.html#data-and-codebook",
+    "href": "portfolio-projects/buhi-report.html#data-and-codebook",
+    "title": "Buhi: Revenue and advertising efficiency",
+    "section": "Data and codebook",
+    "text": "Data and codebook\nSource: my Stukent Round 10 Campaign Optimization leaderboard and channel/ad review screenshots, captured December 9, 2026. The three files are manually transcribed aggregates, not raw event exports. Only my own results are included. Earlier rounds are omitted because original spend and revenue are not verified here.\nChannel data · Overall data · Ad data\n\n\n\n\n\n\n\nField\nDefinition\n\n\n\n\nchannel, ad\nPlatform advertising channel and ad label; ad records cover Search and Display only\n\n\nbudget, spend, revenue\nAllocated budget, actual cost and reported attributed revenue in simulated USD; ad-level spend missing for Search\n\n\nimpressions, clicks, conversions\nPlatform-reported counts\n\n\nround, rank, participants\nSimulation round, leaderboard position and number of listed participants\n\n\nreported_profit\nSimulation-reported revenue less ad cost; not net business profit\n\n\nroas, ctr, cvr, cpa, cpc, budget_use\nRevenue/spend, clicks/impressions, conversions/clicks, spend/conversions, spend/clicks and spend/budget\n\n\n\nDownload the full data codebook"
+  },
+  {
+    "objectID": "portfolio-projects/buhi-report.html#reproducible-analysis",
+    "href": "portfolio-projects/buhi-report.html#reproducible-analysis",
+    "title": "Buhi: Revenue and advertising efficiency",
+    "section": "Reproducible analysis",
+    "text": "Reproducible analysis\n\nlibrary(tidyverse)\nchannels &lt;- read_csv(\"../portfolio-data/buhi-round10-channels.csv\", show_col_types = FALSE) |&gt;\n  mutate(roas = revenue / spend, budget_use = spend / budget,\n         revenue_share = revenue / sum(revenue))\noverall &lt;- read_csv(\"../portfolio-data/buhi-round10-overall.csv\", show_col_types = FALSE) |&gt;\n  mutate(roas = revenue / spend, ctr = clicks / impressions,\n         cvr = conversions / clicks, cpa = spend / conversions,\n         cpc = spend / clicks)\nchannels\n\n# A tibble: 3 × 7\n  channel  budget  spend revenue  roas budget_use revenue_share\n  &lt;chr&gt;     &lt;dbl&gt;  &lt;dbl&gt;   &lt;dbl&gt; &lt;dbl&gt;      &lt;dbl&gt;         &lt;dbl&gt;\n1 Search    21450 20984.  103305  4.92      0.978        0.690 \n2 Display    1650  1245.    3770  3.03      0.755        0.0252\n3 Shopping  12900 12897.   42660  3.31      1.000        0.285 \n\noverall\n\n# A tibble: 1 × 14\n  round  rank participants impressions clicks conversions  spend revenue\n  &lt;dbl&gt; &lt;dbl&gt;        &lt;dbl&gt;       &lt;dbl&gt;  &lt;dbl&gt;       &lt;dbl&gt;  &lt;dbl&gt;   &lt;dbl&gt;\n1    10     2           30     1065055  42929        2579 35127.  149735\n# ℹ 6 more variables: reported_profit &lt;dbl&gt;, roas &lt;dbl&gt;, ctr &lt;dbl&gt;, cvr &lt;dbl&gt;,\n#   cpa &lt;dbl&gt;, cpc &lt;dbl&gt;\n\n\n\nchannels |&gt;\n  summarise(budget = sum(budget), spend = sum(spend), revenue = sum(revenue),\n            spend_difference = sum(spend) - overall$spend,\n            revenue_difference = sum(revenue) - overall$revenue,\n            roas = sum(revenue) / sum(spend))\n\n# A tibble: 1 × 6\n  budget  spend revenue spend_difference revenue_difference  roas\n   &lt;dbl&gt;  &lt;dbl&gt;   &lt;dbl&gt;            &lt;dbl&gt;              &lt;dbl&gt; &lt;dbl&gt;\n1  36000 35127.  149735                0                  0  4.26\n\n\nChannel totals reconcile to $35,126.79 spend and $149,735 revenue. The allocated budget totals $36,000. The overall ROAS is 4.26, CTR 4.03%, conversion rate 6.01% and CPA $13.62. The simulation reported second place among 30 participants by revenue.\n\nchannels |&gt;\n  ggplot(aes(reorder(channel, roas), roas)) +\n  geom_col(fill = \"#087f8c\", width = .6) +\n  geom_text(aes(label = sprintf(\"%.2fx\", roas)), hjust = -.12) +\n  coord_flip() + scale_y_continuous(limits = c(0, 5.7)) +\n  labs(x = NULL, y = \"Reported revenue / ad spend\") + theme_minimal()\n\n\n\n\n\n\n\n\nSearch produced 69.0% of revenue at 4.92x ROAS, compared with 3.31x for Shopping and 3.03x for Display. Search used 97.8% of its budget; Shopping nearly 100%; Display 75.5%.\n\nads &lt;- read_csv(\"../portfolio-data/buhi-round10-ads.csv\", show_col_types = FALSE) |&gt;\n  mutate(ctr = clicks / impressions, cvr = conversions / clicks,\n         roas = if_else(is.na(spend), NA_real_, revenue / spend))\nads\n\n# A tibble: 6 × 10\n  channel ad        impressions clicks conversions revenue  spend    ctr     cvr\n  &lt;chr&gt;   &lt;chr&gt;           &lt;dbl&gt;  &lt;dbl&gt;       &lt;dbl&gt;   &lt;dbl&gt;  &lt;dbl&gt;  &lt;dbl&gt;   &lt;dbl&gt;\n1 Search  College …      344847  17828         997   64805   NA   0.0517 0.0559 \n2 Search  Work mes…       71095   2885         169   10140   NA   0.0406 0.0586 \n3 Search  Gym duff…       87382   3163         291   11640   NA   0.0362 0.0920 \n4 Search  Travel d…       97506   4489         418   16720   NA   0.0460 0.0931 \n5 Display Everyday…      351780   6665          55    3575 1200.  0.0189 0.00825\n6 Display Backpack…       11807    300           3     195   45.2 0.0254 0.01   \n# ℹ 1 more variable: roas &lt;dbl&gt;\n\n\nThe college backpack Search ad led Search revenue ($64,805); the travel duffel ad had the highest conversion rate among the four Search ads (9.31%). The small Display retargeting ad returned 4.31x on only three conversions, so its scalability is unproven."
+  },
+  {
+    "objectID": "portfolio-projects/buhi-report.html#recommendation-and-limits",
+    "href": "portfolio-projects/buhi-report.html#recommendation-and-limits",
+    "title": "Buhi: Revenue and advertising efficiency",
+    "section": "Recommendation and limits",
+    "text": "Recommendation and limits\nInvestigate a controlled incremental Search budget test while monitoring marginal returns and keeping Display’s possible assist role in view. The simulator explicitly indicates that Display boosted Search and Shopping revenue. Reported channel ROAS is descriptive, not incremental or causal. No product margins, attribution model details or full Shopping ad-level data are available. Do not treat revenue less ad cost as real net profit."
+  },
+  {
+    "objectID": "portfolio-projects/ga4-sample-report.html",
+    "href": "portfolio-projects/ga4-sample-report.html",
+    "title": "GA4 ecommerce traffic and purchase behavior",
+    "section": "",
+    "text": "Where does the ecommerce customer journey lose the most observed users, and how does session purchase rate vary by segment? This is Google’s obfuscated Merchandise Store sample, November 1, 2020–January 31, 2021. Source: Google Developers and Group 6 CEP11 Data Preparation, GA4-5 and GA4-6 validation summaries. Collaborative coursework; these are not my personal website or client results. My individual SQL work is linked separately in GA4 SQL coursework.\nThe CSVs reproduce documented aggregate results, not raw events. Overview · Segments · Ordered funnel."
+  },
+  {
+    "objectID": "portfolio-projects/ga4-sample-report.html#business-question-and-provenance",
+    "href": "portfolio-projects/ga4-sample-report.html#business-question-and-provenance",
+    "title": "GA4 ecommerce traffic and purchase behavior",
+    "section": "",
+    "text": "Where does the ecommerce customer journey lose the most observed users, and how does session purchase rate vary by segment? This is Google’s obfuscated Merchandise Store sample, November 1, 2020–January 31, 2021. Source: Google Developers and Group 6 CEP11 Data Preparation, GA4-5 and GA4-6 validation summaries. Collaborative coursework; these are not my personal website or client results. My individual SQL work is linked separately in GA4 SQL coursework.\nThe CSVs reproduce documented aggregate results, not raw events. Overview · Segments · Ordered funnel."
+  },
+  {
+    "objectID": "portfolio-projects/ga4-sample-report.html#codebook",
+    "href": "portfolio-projects/ga4-sample-report.html#codebook",
+    "title": "GA4 ecommerce traffic and purchase behavior",
+    "section": "Codebook",
+    "text": "Codebook\n\n\n\n\n\n\n\nField\nDefinition\n\n\n\n\ndays, events, page_views, purchase_events\nDays covered and counts of exported event rows, page_view events and purchase events\n\n\nobserved_ids (overview)\nDistinct observed user_pseudo_id, not known people\n\n\nsessions\nDistinct valid pairs of user_pseudo_id and integer ga_session_id\n\n\npurchasing_sessions\nObserved sessions with at least one purchase event\n\n\nsegment\nTime or device / first-user medium segment; segments overlap\n\n\nstage, observed_ids (funnel)\nOrdered user-ID stage and count reaching that stage, potentially across sessions\n\n\n\nDownload the full data codebook"
+  },
+  {
+    "objectID": "portfolio-projects/ga4-sample-report.html#reproducible-aggregate-analysis",
+    "href": "portfolio-projects/ga4-sample-report.html#reproducible-aggregate-analysis",
+    "title": "GA4 ecommerce traffic and purchase behavior",
+    "section": "Reproducible aggregate analysis",
+    "text": "Reproducible aggregate analysis\n\nlibrary(tidyverse)\noverview &lt;- read_csv(\"../portfolio-data/ga4-sample-overview.csv\", show_col_types = FALSE)\noverview |&gt; mutate(session_purchase_rate = purchasing_sessions / sessions)\n\n# A tibble: 1 × 8\n   days  events observed_ids sessions page_views purchase_events\n  &lt;dbl&gt;   &lt;dbl&gt;        &lt;dbl&gt;    &lt;dbl&gt;      &lt;dbl&gt;           &lt;dbl&gt;\n1    92 4295584       270154   360129    1350428            5692\n# ℹ 2 more variables: purchasing_sessions &lt;dbl&gt;, session_purchase_rate &lt;dbl&gt;\n\nsegments &lt;- read_csv(\"../portfolio-data/ga4-sample-segments.csv\", show_col_types = FALSE) |&gt;\n  mutate(rate = purchasing_sessions / sessions)\nsegments\n\n# A tibble: 5 × 4\n  segment                     sessions purchasing_sessions   rate\n  &lt;chr&gt;                          &lt;dbl&gt;               &lt;dbl&gt;  &lt;dbl&gt;\n1 All sessions                  360129                4848 0.0135\n2 December 2020                 133351                2115 0.0159\n3 Mobile                        143185                1995 0.0139\n4 Organic (first-user medium)   122841                1347 0.0110\n5 Mobile and organic             49050                 580 0.0118\n\n\n\nsegments |&gt;\n  ggplot(aes(reorder(segment, rate), rate)) +\n  geom_col(fill = \"#087f8c\") + coord_flip() +\n  scale_y_continuous(labels = scales::label_percent(accuracy = .1)) +\n  labs(x = NULL, y = \"Session purchase rate\") + theme_minimal()\n\n\n\n\n\n\n\n\n\nfunnel &lt;- read_csv(\"../portfolio-data/ga4-sample-funnel.csv\", show_col_types = FALSE) |&gt;\n  mutate(stage = fct_inorder(stage), share = observed_ids / first(observed_ids),\n         dropoff = 1 - observed_ids / lag(observed_ids))\nfunnel\n\n# A tibble: 4 × 4\n  stage          observed_ids  share dropoff\n  &lt;fct&gt;                 &lt;dbl&gt;  &lt;dbl&gt;   &lt;dbl&gt;\n1 View product          61252 1       NA    \n2 Add to cart           12052 0.197    0.803\n3 Begin checkout         4909 0.0801   0.593\n4 Purchase               2833 0.0463   0.423\n\n\n\nfunnel |&gt;\n  ggplot(aes(stage, observed_ids)) + geom_col(fill = \"#087f8c\") +\n  geom_text(aes(label = scales::comma(observed_ids)), vjust = -.4) +\n  scale_y_continuous(expand = expansion(mult = c(0, .15))) +\n  labs(x = NULL, y = \"Observed user IDs\") + theme_minimal()"
+  },
+  {
+    "objectID": "portfolio-projects/ga4-sample-report.html#interpretation-and-limitations",
+    "href": "portfolio-projects/ga4-sample-report.html#interpretation-and-limitations",
+    "title": "GA4 ecommerce traffic and purchase behavior",
+    "section": "Interpretation and limitations",
+    "text": "Interpretation and limitations\nOverall session purchase rate is 1.35%. The ordered user-ID funnel completion is 4.63% and view-to-cart drop-off is 80.32%. These use different denominators. Investigate product-page information and merchandising before controlled tests. Organic is first-user medium, not session attribution. Segment comparisons are descriptive, not causal; the sample has obfuscated placeholders and missing landing pages. The original team verified its SQL-to-dashboard outputs, not equivalence to the live GA4 interface. The R code reproduces the aggregate analysis, not the original raw-event extraction.\nMy individual GA4 SQL Pack · Google sample dataset"
+  },
+  {
+    "objectID": "portfolio-slides/buhi.html#decision-for-a-paid-media-manager",
+    "href": "portfolio-slides/buhi.html#decision-for-a-paid-media-manager",
+    "title": "Where should the next ad dollar go?",
+    "section": "Decision for a paid-media manager",
+    "text": "Decision for a paid-media manager\nHow should the next budget be allocated across Search, Shopping and Display?\n\nCompare reported revenue with actual spend, then test marginal returns before scaling."
+  },
+  {
+    "objectID": "portfolio-slides/buhi.html#final-round-performance",
+    "href": "portfolio-slides/buhi.html#final-round-performance",
+    "title": "Where should the next ad dollar go?",
+    "section": "Final-round performance",
+    "text": "Final-round performance\n\n\n$149,735\nSimulated revenue\n#2 of 30 on the revenue leaderboard\n\n4.26×\nOverall ROAS\n2,579 conversions · 6.01% CVR\n\nSource: my Round 10 Stukent leaderboard."
+  },
+  {
+    "objectID": "portfolio-slides/buhi.html#search-led-reported-efficiency",
+    "href": "portfolio-slides/buhi.html#search-led-reported-efficiency",
+    "title": "Where should the next ad dollar go?",
+    "section": "Search led reported efficiency",
+    "text": "Search led reported efficiency"
+  },
+  {
+    "objectID": "portfolio-slides/buhi.html#volume-is-not-the-whole-story",
+    "href": "portfolio-slides/buhi.html#volume-is-not-the-whole-story",
+    "title": "Where should the next ad dollar go?",
+    "section": "Volume is not the whole story",
+    "text": "Volume is not the whole story\n\nSearch: $103,305 revenue; 97.8% budget used.\nShopping: $42,660 revenue; nearly 100% budget used.\nDisplay: $3,770 revenue; 75.5% budget used.\n\n\nThe simulator indicates that Display boosted Search and Shopping. Direct ROAS does not capture all possible assists."
+  },
+  {
+    "objectID": "portfolio-slides/buhi.html#recommendation",
+    "href": "portfolio-slides/buhi.html#recommendation",
+    "title": "Where should the next ad dollar go?",
+    "section": "Recommendation",
+    "text": "Recommendation\n\nTest incremental Search spend while measuring marginal ROAS and the possible contribution of Display.\n\n\nMonitor conversion cost and product margins.\nAvoid assuming channel results are causal or scalable.\nUse consistent attribution and compare controlled budget changes.\n\nData: manually transcribed Round 10 leaderboard and channel summaries."
+  },
+  {
+    "objectID": "styling.html",
+    "href": "styling.html",
+    "title": "How I Styled This Site",
+    "section": "",
+    "text": "I started with Quarto’s Cosmo theme and added teal links, a navy navigation bar, and a light background. I also made a note style and a small project card. As the portfolio grew, I added a separate stylesheet for the homepage and project layouts.\nHTML gives a page its structure. CSS controls how it looks, including the colors, fonts, borders, and spacing. SCSS lets me use variables and nest related rules. Quarto turns that SCSS into CSS when I render the site."
+  },
+  {
+    "objectID": "styling.html#what-i-wanted-to-change",
+    "href": "styling.html#what-i-wanted-to-change",
+    "title": "How I Styled This Site",
+    "section": "",
+    "text": "I started with Quarto’s Cosmo theme and added teal links, a navy navigation bar, and a light background. I also made a note style and a small project card. As the portfolio grew, I added a separate stylesheet for the homepage and project layouts.\nHTML gives a page its structure. CSS controls how it looks, including the colors, fonts, borders, and spacing. SCSS lets me use variables and nest related rules. Quarto turns that SCSS into CSS when I render the site."
+  },
+  {
+    "objectID": "styling.html#load-the-style-files",
+    "href": "styling.html#load-the-style-files",
+    "title": "How I Styled This Site",
+    "section": "Load the Style Files",
+    "text": "Load the Style Files\nformat:\n  html:\n    theme: [cosmo, site.scss, portfolio.scss]\n    css: styles.css\nsite.scss changes the theme, portfolio.scss styles the portfolio layouts, and styles.css adds a few specific rules. The dashboard loads dashboard.scss for its own layout."
+  },
+  {
+    "objectID": "styling.html#try-a-css-class",
+    "href": "styling.html#try-a-css-class",
+    "title": "How I Styled This Site",
+    "section": "Try a CSS Class",
+    "text": "Try a CSS Class\n\nCheck the scale. A high borrowing-rate score means the respondent thinks the rate is high. It doesn’t mean they’re more satisfied.\n\n.sample-note {\n  padding: 1rem 1.25rem;\n  margin: 1rem 0;\n  border-left: 4px solid #087f8c;\n  background-color: #edf4f5;\n  color: #183f52;\n}\npadding adds space inside the border. margin adds space outside it. The colored border helps the note stand out without making the text bigger.\nI attach the class to a Markdown div like this:\n::: {.sample-note}\nThe note goes here.\n:::"
+  },
+  {
+    "objectID": "styling.html#pick-the-right-selector",
+    "href": "styling.html#pick-the-right-selector",
+    "title": "How I Styled This Site",
+    "section": "Pick the Right Selector",
+    "text": "Pick the Right Selector\n\n\n\nSelector\nWhat it selects\n\n\n\n\nh2\nAll level-two headings\n\n\n.sample-note\nAnything with the sample-note class\n\n\n#project-example\nThe element with that one ID\n\n\n.learning-card h3\nLevel-three headings inside a learning card\n\n\n.project-link:hover\nA project link while the pointer is over it\n\n\n\nA class is useful when I want to reuse a style. An ID identifies one element and can also give me a place to link to on the page."
+  },
+  {
+    "objectID": "styling.html#keep-colors-in-scss-variables",
+    "href": "styling.html#keep-colors-in-scss-variables",
+    "title": "How I Styled This Site",
+    "section": "Keep Colors in SCSS Variables",
+    "text": "Keep Colors in SCSS Variables\n/*-- scss:defaults --*/\n$portfolio-teal: #087f8c;\n$portfolio-navy: #183f52;\n\n$primary: $portfolio-teal;\n$navbar-bg: $portfolio-navy;\n$navbar-fg: #ffffff;\nIf I want to try another main color, I can change $portfolio-teal in one place. The theme settings and rules using it will use the new value."
+  },
+  {
+    "objectID": "styling.html#nest-a-rule-inside-a-card",
+    "href": "styling.html#nest-a-rule-inside-a-card",
+    "title": "How I Styled This Site",
+    "section": "Nest a Rule Inside a Card",
+    "text": "Nest a Rule Inside a Card\n\n\nMy Case 31 dashboard\nSee the employee ratings and service-awareness charts from the credit union case.\nOpen the dashboard\n\n\n/*-- scss:rules --*/\n.learning-card {\n  border: 1px solid #c7d9dd;\n  border-top: 4px solid $portfolio-teal;\n  border-radius: 0.6rem;\n  padding: 1.25rem;\n\n  h3 {\n    margin-top: 0;\n    color: $portfolio-navy;\n  }\n}\nThe nested h3 rule changes headings inside the card. It becomes .learning-card h3 in the CSS, so other headings keep their usual style."
+  },
+  {
+    "objectID": "styling.html#make-links-easy-to-find",
+    "href": "styling.html#make-links-easy-to-find",
+    "title": "How I Styled This Site",
+    "section": "Make Links Easy to Find",
+    "text": "Make Links Easy to Find\n.project-link {\n  color: $portfolio-navy;\n  text-decoration: underline;\n\n  &:hover,\n  &:focus-visible {\n    color: #066773;\n    text-decoration-thickness: 0.15em;\n  }\n}\nThe & stands for .project-link. I can press Tab to check the focus style, then narrow the browser window to check how the page fits."
+  },
+  {
+    "objectID": "styling.html#resources-i-used",
+    "href": "styling.html#resources-i-used",
+    "title": "How I Styled This Site",
+    "section": "Resources I Used",
+    "text": "Resources I Used\n\nQuarto themes and SCSS\nMDN: CSS selectors\nSass: nesting style rules"
+  }
+]

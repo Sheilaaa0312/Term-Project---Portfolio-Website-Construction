@@ -1,0 +1,70 @@
+---
+title: "PhD Orthodontics | Content and Lead Generation Strategy"
+subtitle: "Turning patient information needs into a prioritized website content roadmap"
+description: "Xueying Luo’s AO3 contribution to the Cal Poly Pomona MSDM Group 6 capstone, including competitor benchmarking, content gap analysis and measurement planning."
+toc: true
+---
+
+::: {.section-note}
+**Client consulting · Group 6 · Fall 2026 proposal phase completed**  
+My responsibility: AO3 — Content and Lead Generation Strategy. The research and implementation phases are ongoing. This public-facing summary describes our project approach and my contributions; it does not disclose internal client records or claim completed impact.
+:::
+
+## Business challenge
+
+PhD Orthodontics wants to improve its digital marketing and support consultation inquiries. The project addresses website usability, SEO, content and lead generation, Google Ads, and consumer insights. My objective focuses on the information prospective patients need to evaluate treatments, compare providers, and decide whether to contact the practice. San Gabriel is the immediate focus; location-specific opportunities for Chino Hills will be considered as expansion plans become clearer.
+
+## My contribution
+
+As the AO3 researcher, I developed the content gap analysis framework, prepared the competitive analysis and research methods, and presented the competitive landscape, AO3 approach and data-informed marketing strategy during the fall proposal phase. I also contributed to the group's research design and analysis planning. Our final proposal establishes the methods for the next phase rather than reporting completed content-gap findings or measured campaign impact.
+
+## Research questions and analytical approach
+
+| Research question | Planned evidence and method | Decision supported |
+|---|---|---|
+| **RQ1 — Consumer information needs:** What potential information needs and decision barriers can be identified? | Orthodontic literature, thematic coding of public reviews, supplementary search-term and eligible survey evidence | Identify topics to investigate |
+| **RQ2 — Website content gaps:** To what extent does the existing website address those needs, and which gaps should be prioritized? | Website content audit, structured coverage and clarity assessment, competitor benchmarking | Identify missing, incomplete or unclear content |
+| **RQ3 — Content and lead-generation performance:** How do engagement and consultation-related action rates vary by content category? | Descriptive analysis of validated GA4 data; aggregate inquiry records if available | Inform content priorities and measurement |
+
+## Preliminary competitive benchmarking
+
+I compared the public-facing content and positioning of PhD Orthodontics, Valley Smiles Orthodontics, and San Marino Orthodontics. The proposal identifies the following areas to investigate; they are not confirmed website-wide gaps.
+
+| Benchmark dimension | Observation from proposal-stage review | Question for the audit |
+|---|---|---|
+| Provider positioning | PhD emphasizes research expertise and craniofacial specialization. | Is this expertise communicated clearly to prospective patients? |
+| Treatment information | Competitor pages provide examples of treatment guidance and educational resources. | Are treatment choices, steps and expectations sufficiently explained? |
+| Payment and consultation guidance | Competitors offer examples of financial information, consultation forms and patient resources. | Can visitors understand payment options and the next step toward a consultation? |
+
+Competitor coverage is a benchmark, not evidence that a particular page increases consultation bookings.
+
+## Content Gap Analysis: how the audit will work
+
+The unit of analysis is **one information topic on one webpage**. The inventory will record practice, page title, URL, page type, review date and accessibility status.
+
+| Coverage score | Meaning |
+|---|---|
+| 0 — Absent | Relevant topic is not addressed. |
+| 1 — Brief | Topic is mentioned but not sufficiently explained. |
+| 2 — Explained | Substantive explanation helps answer a likely patient question. |
+
+Clarity will be recorded separately from coverage. Inaccessible pages and nonapplicable topics will not be scored as zero. A website-level gap will be assessed only after reviewing other relevant pages. The strongest documented coverage informs website-level comparisons. The final written proposal specifies a single AO3 coder using a documented codebook; intercoder reliability will not be assessed, and researcher judgment is a limitation.
+
+[Download the blank audit template](portfolio-data/ao3-audit-template.csv) · [View the analytics methodology and codebook](portfolio-projects/ao3-content-analysis.qmd)
+
+## From evidence to marketing decisions
+
+The planned content priority matrix will combine information needs, documented coverage and clarity, competitor examples, validated behavioral context and client priorities. The resulting content roadmap may include treatment pages, FAQs, educational resources, financial information, provider information, consultation guidance and relevant calls to action. These are candidate deliverables, not finalized recommendations.
+
+Selected changes will require client approval and feasibility review. Post-implementation evaluation will compare validated engagement and consultation-related actions across comparable periods. Changes in traffic, tracking and other marketing activity will be considered before interpreting any observed differences.
+
+## Project status and limitations
+
+- Completed in fall: competitive comparison, proposal-stage research design, and proposal presentation.
+- Next phase: systematic audit and thematic coding, analysis of suitable validated data, content prioritization and client-approved implementation.
+- Survey analysis depends on appropriate research authorization, eligibility and data quality; no survey findings are reported here.
+- Consultation-related events do not necessarily represent actual bookings; actual inquiry attribution requires reliable linkage.
+
+**Source:** Group 6, *PhD Orthodontics CEP proposal and written report*, Fall 2026, especially the AO3 objectives, competitive analysis, Chapter 3 methods and AO3 data analysis table. This is an individual summary of my role in a collaborative project.
+
+[Back to Digital Marketing](digital-marketing.qmd){.btn .btn-outline-primary}

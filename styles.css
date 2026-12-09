@@ -1,0 +1,10 @@
+/* Reusable note style. */
+.sample-note {
+  padding: 1rem 1.25rem;
+  margin: 1rem 0;
+  border-left: 4px solid #087f8c;
+  background-color: #edf4f5;
+  color: #183f52;
+}
+.quarto-about-jolla .about-contents { text-align: left; }
+pre { overflow-x: auto; }

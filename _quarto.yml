@@ -1,0 +1,80 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - index.qmd
+    - digital-marketing.qmd
+    - marketing-analytics.qmd
+    - resume.qmd
+    - presentation.qmd
+    - ga4-sample.qmd
+    - portfolio-projects/ao3-content-analysis.qmd
+    - portfolio-projects/buhi-report.qmd
+    - portfolio-projects/case31.qmd
+    - portfolio-projects/ga4-sample-report.qmd
+    - portfolio-projects/ga4-sql.qmd
+    - portfolio-slides/buhi.qmd
+    - dashboard.qmd
+    - case31-dashboard.qmd
+    - case-study.qmd
+    - styling.qmd
+    - listings.qmd
+  resources:
+    - portfolio-data/ao3-audit-template.csv
+    - portfolio-data/buhi-round10-ads.csv
+    - portfolio-data/buhi-round10-channels.csv
+    - portfolio-data/buhi-round10-overall.csv
+    - portfolio-data/ga4-event-types.csv
+    - portfolio-data/ga4-event-types.sql
+    - portfolio-data/ga4-sample-funnel.csv
+    - portfolio-data/ga4-sample-overview.csv
+    - portfolio-data/ga4-sample-segments.csv
+    - portfolio-data/CODEBOOK.md
+    - portfolio-slides/buhi.qmd
+    - portfolio-slides/deck.scss
+    - portfolio-slides/deck.css
+    - resume/*.pdf
+website:
+  title: "Xueying Luo"
+  description: "Xueying (Sheila) Luo — SEO, digital marketing, and marketing analytics portfolio."
+  # Set site-url to your actual Netlify production URL before final rendering.
+  # site-url: https://YOUR-ACTUAL-SITE.netlify.app/
+  open-graph: true
+  repo-url: https://github.com/Sheilaaa0312/M10-Hands-on-Practice
+  search: true
+  navbar:
+    left:
+      - {href: index.qmd, text: Home}
+      - {href: digital-marketing.qmd, text: Digital Marketing}
+      - {href: marketing-analytics.qmd, text: Marketing Analytics}
+      - {href: resume.qmd, text: Résumé}
+      - {href: presentation.qmd, text: Advertising Performance}
+      - {href: ga4-sample.qmd, text: Web Analytics}
+      - text: Archive
+        menu:
+          - {href: dashboard.qmd, text: Case 31 Dashboard}
+          - {href: styling.qmd, text: CSS/SCSS}
+          - {href: listings.qmd, text: Listings}
+    right:
+      - icon: linkedin
+        href: https://www.linkedin.com/in/xueying-luo-1a4ba1263/
+        aria-label: LinkedIn
+      - icon: github
+        href: https://github.com/Sheilaaa0312
+        aria-label: GitHub
+  page-footer:
+    left: "© 2026 Xueying Luo"
+    right: "Built with Quarto · Marketing and analytics portfolio"
+  # Enable only after creating/confirming the correct GA4 web stream:
+  # google-analytics: "G-XXXXXXXXXX"
+  # cookie-consent: true
+format:
+  html:
+    theme: [cosmo, site.scss, portfolio.scss]
+    css: styles.css
+    lang: en
+    toc: true
+    code-copy: true
+    highlight-style: github
+    fig-alt: "Analytical figure; accompanying text describes the result."
+editor: source

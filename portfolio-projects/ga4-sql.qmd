@@ -1,0 +1,48 @@
+---
+title: "GA4 event data with BigQuery SQL"
+description: "SQL coursework and marketing measurement using GA4 event data."
+categories: [SQL, BigQuery, GA4]
+---
+
+## Business question
+
+How can event-level data help marketers understand acquisition, engagement and purchase behavior?
+
+## Work completed
+
+My SQL coursework explores Google Analytics event data using BigQuery. The source repositories document the queries and original outputs. I use these exercises to practice filtering events, aggregating records, and defining appropriate denominators rather than relying on raw event totals alone.
+
+[GA4 SQL pack](https://github.com/Sheilaaa0312/GA4-4_SQL_Pack){.btn .btn-primary}
+
+[SQL learning portfolio](https://github.com/Sheilaaa0312/ibm-6500-sql-learning-portfolio) · [GA4 lecture 1](https://github.com/Sheilaaa0312/Luo-Xueying-lecture1-ga4) · [GA4 lecture 2](https://github.com/Sheilaaa0312/Luo-Xueying-lecture2-ga4)
+
+## My individual SQL example: which events were most common?
+
+For my GA4-4 assignment, I queried the same public sample for November 1–7, 2020. I grouped events by name and counted event rows and distinct observed user IDs. Here is one of my eight queries and its top five results.
+
+```sql
+SELECT
+  event_name,
+  COUNT(*) AS event_count,
+  COUNT(DISTINCT user_pseudo_id) AS user_count
+FROM `bigquery-public-data.ga4_obfuscated_sample_ecommerce.events_*`
+WHERE _TABLE_SUFFIX BETWEEN '20201101' AND '20201107'
+GROUP BY event_name
+ORDER BY event_count DESC;
+```
+
+| Event | Event count | Observed user IDs |
+|---|---:|---:|
+| page_view | 101,490 | 19,902 |
+| user_engagement | 91,167 | 16,210 |
+| scroll | 36,618 | 12,016 |
+| view_item | 33,746 | 4,937 |
+| session_start | 25,141 | 19,894 |
+
+Page views were the most common recorded activity. However, a person can trigger multiple events, and these ID counts are not necessarily distinct people. The one-week results are separate from the three-month team analysis below.
+
+[See all eight SQL queries and original results](https://github.com/Sheilaaa0312/GA4-4_SQL_Pack/blob/main/GA4-4_SQL_Pack.qmd).
+
+## Measurement principle
+
+Event counts, users, and sessions answer different questions. Before comparing channels, verify the scope of attribution, the date range, and whether purchase events are deduplicated appropriately. Course/sample results are not traffic from this portfolio.

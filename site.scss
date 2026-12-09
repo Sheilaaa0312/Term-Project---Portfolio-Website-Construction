@@ -1,0 +1,25 @@
+/*-- scss:defaults --*/
+$primary: #23445e;
+$body-bg: #fcfcfd;
+$body-color: #243440;
+$link-color: #087a80;
+$navbar-bg: #23445e;
+$navbar-fg: #ffffff;
+$font-family-sans-serif: Arial, Helvetica, sans-serif;
+$headings-font-family: Arial, Helvetica, sans-serif;
+
+/*-- scss:rules --*/
+h1, h2, h3 { font-weight: 700; }
+h1 { color: #183b58; }
+h2 { color: #21697a; }
+h3 { color: #23445e; }
+p, li { line-height: 1.65; }
+a:hover { text-decoration: underline; }
+#TOC { font-size: 0.94rem; }
+.quarto-title-block .subtitle { color: #546d80; }
+.quarto-about-jolla .about-contents { text-align: left; }
+.cardish { background: #ffffff; border: 1px solid #e1e9ec; border-radius: 9px; padding: 1.15rem; margin-bottom: 1rem; }
+a:focus-visible, button:focus-visible { outline: 3px solid #cd863d; outline-offset: 2px; }
+
+/* Small layout refinements */
+pre { overflow-x: auto; }

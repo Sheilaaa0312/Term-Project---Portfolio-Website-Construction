@@ -1,0 +1,85 @@
+---
+title: "Digital Marketing"
+subtitle: "Search, content and customer-focused strategy"
+description: "SEO, social media, client consulting and advertising projects by Xueying Luo."
+---
+
+I enjoy figuring out what people are looking for, creating content that answers their questions, and finding ways to measure whether it is helping. Here are a few projects that have shaped how I approach digital marketing.
+
+## SEO and content growth
+
+::::::: portfolio-card
+[INTERNSHIP · 2025]{.eyebrow}
+
+### BeautyPlus & AirBrush — International SEO
+
+During my SEO internship at Pixocial, I worked on content for international search markets, especially Vietnam. I researched keywords, developed content briefs, reviewed rankings and looked for opportunities to strengthen internal and external links.
+
+:::::: portfolio-grid
+::: portfolio-card
+[40+]{.metric-number}
+
+Content briefs
+:::
+
+::: portfolio-card
+[3,000+]{.metric-number}
+
+Daily blog views reported for the content
+:::
+
+::: portfolio-card
+[80%]{.metric-number}
+
+Targeted articles with improved rankings after updates
+:::
+::::::
+
+One of the most interesting parts of the internship was revisiting content after a Google algorithm update. It taught me that SEO isn't just about publishing new articles. Sometimes the best opportunity is improving an existing page, making it easier to find and more useful to readers.
+:::::::
+
+## Social media and pre-launch marketing
+
+::: portfolio-card
+[INTERNSHIP · 2026]{.eyebrow}
+
+### Tesee — AI smart glasses
+
+I researched competing Kickstarter campaigns, helped plan social content and worked with photographers and designers on marketing assets. I also built a list of more than 350 potential creators for future influencer outreach.
+
+This experience helped me understand how product positioning, audience research and creative execution fit together. The creator list was a planning resource, not a record of completed partnerships.
+:::
+
+## Client consulting
+
+::: portfolio-card
+[GRADUATE CAPSTONE · IN PROGRESS]{.eyebrow}
+
+### PhD Orthodontics — Content and lead generation
+
+What questions do people have before choosing an orthodontic provider? My role in Group 6's capstone is to explore how the practice's website can better answer those questions. I completed competitive benchmarking and developed the research approach for content gap analysis during our fall proposal phase. The full audit and analysis are still in progress.
+
+[Read my case study](case-study.qmd) · [Explore the methodology](portfolio-projects/ao3-content-analysis.qmd)
+:::
+
+::: portfolio-card
+[TEAM COURSE PROJECT · MARKETING PLAN]{.eyebrow}
+
+### Golf Performance Lab — Digital marketing plan
+
+My team developed a digital marketing plan for an indoor golf training business. I worked on business challenges and positioning, looking at how the studio communicates the value of personalized coaching, advanced technology, transparent pricing and flexible training options.
+
+My recommendations focused on making those benefits easier to understand online, improving customer-data organization and tracking marketing performance before expanding promotions. These are proposed improvements, not measured client outcomes.
+:::
+
+## Paid advertising
+
+::: portfolio-card
+[CLASSROOM SIMULATION · STUKENT]{.eyebrow}
+
+### Buhi — Campaign optimization
+
+I finished second out of 30 participants on the Round 10 revenue leaderboard, generating \$149,735 in simulated revenue with 4.26× ROAS. I worked with Search, Shopping and Display ads and learned why looking at revenue alone can be misleading. Search had the strongest reported ROAS, but Display may have helped other channels perform better.
+
+[Read the analysis](portfolio-projects/buhi-report.qmd) · [Watch the presentation](presentation.qmd)
+:::

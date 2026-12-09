@@ -1,0 +1,13 @@
+# Temporary files created by RStudio and Quarto
+.quarto/
+.Rproj.user/
+.Rhistory
+.RData
+.DS_Store
+**/.DS_Store
+**/*.quarto_ipynb
+
+# Keep the proposal outside the public GitHub repository
+proposal/
+
+/.quarto/

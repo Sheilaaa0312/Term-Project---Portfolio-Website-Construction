@@ -1,0 +1,87 @@
+---
+title: "Where should the next ad dollar go?"
+subtitle: "Buhi Round 10 | Campaign Optimization"
+author: "Xueying Luo (Sheila)"
+format:
+  revealjs:
+    theme: [default, deck.scss]
+    css: deck.css
+    slide-number: true
+    transition: fade
+    width: 1280
+    height: 720
+    footer: "Classroom simulation · not actual business performance"
+    embed-resources: true
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+## Decision for a paid-media manager
+
+How should the next budget be allocated across Search, Shopping and Display?
+
+::: {.decision}
+Compare reported revenue with actual spend, then test marginal returns before scaling.
+:::
+
+## Final-round performance
+
+:::: {.columns}
+::: {.column width="50%"}
+[\$149,735]{.metric-big}
+
+Simulated revenue
+
+**#2 of 30** on the revenue leaderboard
+:::
+::: {.column width="50%"}
+[4.26×]{.metric-big}
+
+Overall ROAS
+
+**2,579** conversions · **6.01%** CVR
+:::
+::::
+
+[Source: my Round 10 Stukent leaderboard.]{.source-note}
+
+## Search led reported efficiency
+
+```{r}
+#| fig-width: 10
+#| fig-height: 4.1
+#| fig-alt: "Search 4.92, Shopping 3.31, Display 3.03."
+library(tidyverse)
+read_csv("../portfolio-data/buhi-round10-channels.csv", show_col_types = FALSE) |>
+  mutate(roas = revenue / spend) |>
+  ggplot(aes(reorder(channel, roas), roas)) +
+  geom_col(fill = "#087f8c", width = .6) +
+  geom_text(aes(label = sprintf("%.2fx", roas)), hjust = -.1, size = 6) +
+  coord_flip() + scale_y_continuous(limits = c(0, 5.8)) +
+  labs(x = NULL, y = "Reported revenue per dollar spent") +
+  theme_minimal(base_size = 20)
+```
+
+## Volume is not the whole story
+
+- Search: $103,305 revenue; 97.8% budget used.
+- Shopping: $42,660 revenue; nearly 100% budget used.
+- Display: $3,770 revenue; 75.5% budget used.
+
+::: {.notes}
+The simulator indicates that Display boosted Search and Shopping. Direct ROAS does not capture all possible assists.
+:::
+
+## Recommendation
+
+::: {.decision}
+Test incremental Search spend while measuring marginal ROAS and the possible contribution of Display.
+:::
+
+- Monitor conversion cost and product margins.
+- Avoid assuming channel results are causal or scalable.
+- Use consistent attribution and compare controlled budget changes.
+
+[Data: manually transcribed Round 10 leaderboard and channel summaries.]{.source-note}
