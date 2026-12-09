@@ -40,7 +40,7 @@ website:
   # Set site-url to your actual Netlify production URL before final rendering.
   # site-url: https://YOUR-ACTUAL-SITE.netlify.app/
   open-graph: true
-  repo-url: https://github.com/Sheilaaa0312/M10-Hands-on-Practice
+  repo-url: https://github.com/Sheilaaa0312/Term-Project---Portfolio-Website-Construction
   search: true
   navbar:
     left:

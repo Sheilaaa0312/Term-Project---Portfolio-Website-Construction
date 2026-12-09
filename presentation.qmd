@@ -10,7 +10,7 @@ My presentation asks a simple question: where should the next ad dollar go? I co
 
 [Open full presentation](portfolio-slides/buhi.qmd){.btn .btn-primary} [Read reproducible report and codebook](portfolio-projects/buhi-report.qmd){.btn .btn-outline-primary}
 
-[Slide source on GitHub (after publishing)](https://github.com/Sheilaaa0312/M10-Hands-on-Practice/blob/main/portfolio-slides/buhi.qmd)
+[Slide source on GitHub (after publishing)](https://github.com/Sheilaaa0312/Term-Project---Portfolio-Website-Construction/blob/main/portfolio-slides/buhi.qmd)
 
 ## How I styled the slides
 
@@ -42,4 +42,4 @@ $link-color: #087f8c;
 - Keyboard navigation and fullscreen viewing.
 :::
 
-[Theme source](portfolio-slides/deck.scss) · [CSS source](portfolio-slides/deck.css) · [GitHub project](https://github.com/Sheilaaa0312/M10-Hands-on-Practice)
+[Theme source](portfolio-slides/deck.scss) · [CSS source](portfolio-slides/deck.css) · [GitHub project](https://github.com/Sheilaaa0312/Term-Project---Portfolio-Website-Construction)
